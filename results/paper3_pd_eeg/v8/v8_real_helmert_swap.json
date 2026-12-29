@@ -1,0 +1,53 @@
+{
+  "iowa_pz_to_cpz": {
+    "n_recordings": 149,
+    "mode": "swap",
+    "proj_rel_frob_median": 2.0469937764063538e-16,
+    "proj_rel_frob_max": 2.7898064193370075e-16,
+    "post_helmert_cov_rel_frob_median": 8.918052432891755e-16,
+    "post_helmert_cov_rel_frob_max": 3.3446760062219377e-15,
+    "pre_helmert_huber_rel_frob_median": 0.05053617633422062,
+    "pre_helmert_huber_rel_frob_max": 0.3159074149248756,
+    "pre_helmert_tyler_nan_count": 149
+  },
+  "unm_eo_cpz_to_pz": {
+    "n_recordings": 75,
+    "mode": "swap",
+    "proj_rel_frob_median": 1.7678537615278823e-16,
+    "proj_rel_frob_max": 4.4826965148253e-16,
+    "post_helmert_cov_rel_frob_median": 7.426053401957568e-16,
+    "post_helmert_cov_rel_frob_max": 1.9447070127565925e-15,
+    "pre_helmert_huber_rel_frob_median": 0.08392554994029164,
+    "pre_helmert_huber_rel_frob_max": 0.38717249036420964,
+    "pre_helmert_tyler_nan_count": 75
+  },
+  "ahepa_a1a2_common_mode": {
+    "n_recordings": 88,
+    "mode": "common_mode",
+    "proj_rel_frob_median": 4.89144624514366e-16,
+    "proj_rel_frob_max": 5.013540398008702e-16,
+    "post_helmert_cov_rel_frob_median": 8.318463081748553e-16,
+    "post_helmert_cov_rel_frob_max": 2.0503638951083257e-15,
+    "pre_helmert_huber_rel_frob_median": 0.2972051839516183,
+    "pre_helmert_huber_rel_frob_max": 12.085020790096975,
+    "pre_helmert_tyler_nan_count": 88
+  },
+  "total_recordings": 312,
+  "stream2_epoch_huber_band_covs_check": {
+    "iowa_pz_to_cpz": {
+      "n_checked": 20,
+      "median_max_band_rel_frob": 1.6861673416757135e-15,
+      "max_band_rel_frob": 4.169971801795558e-15
+    },
+    "unm_eo_cpz_to_pz": {
+      "n_checked": 20,
+      "median_max_band_rel_frob": 2.032612259832995e-15,
+      "max_band_rel_frob": 8.28775824710302e-15
+    },
+    "ahepa_a1a2_common_mode": {
+      "n_checked": 20,
+      "median_max_band_rel_frob": 1.7311580880764477e-15,
+      "max_band_rel_frob": 3.711712952284154e-15
+    }
+  }
+}

@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use SpectroHelmert & FP-CSW, please cite the software and accompanying manuscript."
+title: "SpectroHelmert: Reference-Invariant Biophysical Modeling, Raw-Waveform Tremor Partialization, and Conformal Auditing for Cross-Site Parkinson's Resting EEG"
+version: 1.0.0
+date-released: 2026-12-29
+type: software
+authors:
+  - family-names: Singh
+    given-names: Sukhpal
+    email: ssingh1_phd23@thapar.edu
+    orcid: "https://orcid.org/0009-0005-5458-1300"
+    affiliation: "Department of Computer Science and Engineering, Thapar Institute of Engineering and Technology, Patiala, India"
+  - family-names: Pannu
+    given-names: Husanbir Singh
+    email: hspannu@thapar.edu
+    orcid: "https://orcid.org/0000-0002-8375-5235"
+    affiliation: "Department of Computer Science and Engineering, Thapar Institute of Engineering and Technology, Patiala, India"
+  - family-names: Saini
+    given-names: Poonam
+    email: poonamsaini@pec.edu.in
+    orcid: "https://orcid.org/0000-0002-5271-7025"
+    affiliation: "Department of Computer Science and Engineering, Punjab Engineering College, Chandigarh, India"
+keywords:
+  - Parkinson's disease
+  - resting-state EEG
+  - Helmert reference invariance
+  - Bures-Wasserstein transport
+  - aperiodic parameterization
+  - conformal prediction
+  - tremor partialization
+  - reliability auditing
+repository-code: "https://github.com/sukhpalsinghresearch/spectrohelmert"
+url: "https://github.com/sukhpalsinghresearch/spectrohelmert"
+license: MIT

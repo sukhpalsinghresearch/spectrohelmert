@@ -1,0 +1,428 @@
+{
+  "p1_stream1_ablations": {
+    "fixed": {
+      "iowa": 0.82,
+      "eo_on": 0.7248,
+      "eo_off": 0.7296,
+      "ec_on": 0.6944,
+      "ec_off": 0.7936,
+      "mean_ext": 0.7356
+    },
+    "knee": {
+      "iowa": 0.8220408163265306,
+      "eo_on": 0.6688,
+      "eo_off": 0.6896,
+      "ec_on": 0.6447999999999999,
+      "ec_off": 0.7535999999999999,
+      "mean_ext": 0.6892,
+      "p_vs_fixed_iowa": 0.895552223888056,
+      "p_vs_fixed_eo_on": 0.026986506746626688,
+      "p_vs_fixed_eo_off": 0.15792103948025987,
+      "p_vs_fixed_ec_on": 0.0559720139930035,
+      "p_vs_fixed_ec_off": 0.2448775612193903
+    },
+    "no_age": {
+      "iowa": 0.8193877551020406,
+      "eo_on": 0.72,
+      "eo_off": 0.7328,
+      "ec_on": 0.6896,
+      "ec_off": 0.7968,
+      "mean_ext": 0.7347999999999999,
+      "p_vs_fixed_iowa": 0.9005497251374313,
+      "p_vs_fixed_eo_on": 0.7156421789105447,
+      "p_vs_fixed_eo_off": 0.8605697151424287,
+      "p_vs_fixed_ec_on": 0.63968015992004,
+      "p_vs_fixed_ec_off": 0.7426286856571714
+    },
+    "no_apoff": {
+      "iowa": 0.7983673469387754,
+      "eo_on": 0.6928,
+      "eo_off": 0.7168,
+      "ec_on": 0.6704,
+      "ec_off": 0.7616,
+      "mean_ext": 0.7104,
+      "p_vs_fixed_iowa": 0.20689655172413793,
+      "p_vs_fixed_eo_on": 0.1969015492253873,
+      "p_vs_fixed_eo_off": 0.6486756621689156,
+      "p_vs_fixed_ec_on": 0.255872063968016,
+      "p_vs_fixed_ec_off": 0.33483258370814595
+    },
+    "no_osc": {
+      "iowa": 0.7708163265306123,
+      "eo_on": 0.752,
+      "eo_off": 0.7584000000000001,
+      "ec_on": 0.6991999999999999,
+      "ec_off": 0.7632,
+      "mean_ext": 0.7432,
+      "p_vs_fixed_iowa": 0.04297851074462768,
+      "p_vs_fixed_eo_on": 0.5807096451774113,
+      "p_vs_fixed_eo_off": 0.4867566216891554,
+      "p_vs_fixed_ec_on": 0.8725637181409296,
+      "p_vs_fixed_ec_off": 0.6026986506746627
+    },
+    "no_parcor": {
+      "iowa": 0.8334693877551019,
+      "eo_on": 0.7504,
+      "eo_off": 0.7152000000000001,
+      "ec_on": 0.6752,
+      "ec_off": 0.776,
+      "mean_ext": 0.7292000000000001,
+      "p_vs_fixed_iowa": 0.2658670664667666,
+      "p_vs_fixed_eo_on": 0.42778610694652675,
+      "p_vs_fixed_eo_off": 0.6216891554222889,
+      "p_vs_fixed_ec_on": 0.4127936031984008,
+      "p_vs_fixed_ec_off": 0.5767116441779111
+    }
+  },
+  "tremor_partialized_classifier": {
+    "P1": {
+      "PartCoh_LogFOOOF": {
+        "raw": {
+          "eo_on_auroc": 0.7248,
+          "eo_off_auroc": 0.7296,
+          "eo_on_bal": 0.6799999999999999,
+          "eo_off_bal": 0.72
+        },
+        "zl": {
+          "eo_on_auroc": 0.7296,
+          "eo_off_auroc": 0.736,
+          "eo_on_bal": 0.6799999999999999,
+          "eo_off_bal": 0.74
+        },
+        "wf": {
+          "eo_on_auroc": 0.7343999999999999,
+          "eo_off_auroc": 0.7392,
+          "eo_on_bal": 0.6799999999999999,
+          "eo_off_bal": 0.74
+        },
+        "p_wf_vs_raw_eo_on": 0.3708145927036482,
+        "p_wf_vs_raw_eo_off": 0.3708145927036482,
+        "strata": {
+          "HC": {
+            "n_sessions": 25,
+            "n_unique": 25,
+            "mean_d_zl": -0.0031585313142433293,
+            "mean_abs_d_zl": 0.011550830257119584,
+            "wilc_p_zl": 0.6338268518447876,
+            "mean_d_wf": -0.008159856480251481,
+            "mean_abs_d_wf": 0.01588373179601296,
+            "wilc_p_wf": 1.0
+          },
+          "PD_NonTremulous": {
+            "n_sessions": 41,
+            "n_unique": 22,
+            "mean_d_zl": 0.0005503563253176702,
+            "mean_abs_d_zl": 0.008407327744099455,
+            "wilc_p_zl": 0.44858183588075917,
+            "mean_d_wf": 0.0021326725067141806,
+            "mean_abs_d_wf": 0.011755503354602357,
+            "wilc_p_wf": 0.41090411606546695
+          },
+          "PD_RestTremor+": {
+            "n_sessions": 9,
+            "n_unique": 6,
+            "mean_d_zl": 0.019053398557352233,
+            "mean_abs_d_zl": 0.020778839082738327,
+            "wilc_p_zl": 0.09765625,
+            "mean_d_wf": 0.015393342718725691,
+            "mean_abs_d_wf": 0.023423185444219636,
+            "wilc_p_wf": 0.49609375,
+            "unique_mean_d_zl": 0.014125387165465129,
+            "unique_mean_d_wf": 0.00967188648490683,
+            "unique_wilc_p_wf": 0.5625
+          }
+        }
+      },
+      "SpectroHelmert_EqualZ": {
+        "raw": {
+          "eo_on_auroc": 0.7584,
+          "eo_off_auroc": 0.7504,
+          "eo_on_bal": 0.7,
+          "eo_off_bal": 0.72
+        },
+        "zl": {
+          "eo_on_auroc": 0.76,
+          "eo_off_auroc": 0.76,
+          "eo_on_bal": 0.68,
+          "eo_off_bal": 0.72
+        },
+        "wf": {
+          "eo_on_auroc": 0.7616,
+          "eo_off_auroc": 0.76,
+          "eo_on_bal": 0.7,
+          "eo_off_bal": 0.74
+        },
+        "p_wf_vs_raw_eo_on": 0.7186406796601699,
+        "p_wf_vs_raw_eo_off": 0.3148425787106447,
+        "strata": {
+          "HC": {
+            "n_sessions": 25,
+            "n_unique": 25,
+            "mean_d_zl": -0.0005539296914202962,
+            "mean_abs_d_zl": 0.002435569198966043,
+            "wilc_p_zl": 0.6528410911560059,
+            "mean_d_wf": -0.0013595729778529753,
+            "mean_abs_d_wf": 0.0036438021532124486,
+            "wilc_p_wf": 0.936802864074707
+          },
+          "PD_NonTremulous": {
+            "n_sessions": 41,
+            "n_unique": 22,
+            "mean_d_zl": 0.00020498310867924315,
+            "mean_abs_d_zl": 0.00210679648349032,
+            "wilc_p_zl": 0.37513229986052465,
+            "mean_d_wf": 0.0007182466881947799,
+            "mean_abs_d_wf": 0.003113139117559111,
+            "wilc_p_wf": 0.34131038405666914
+          },
+          "PD_RestTremor+": {
+            "n_sessions": 9,
+            "n_unique": 6,
+            "mean_d_zl": 0.0040583890634948655,
+            "mean_abs_d_zl": 0.00441557049578538,
+            "wilc_p_zl": 0.07421875,
+            "mean_d_wf": 0.0024249434123757387,
+            "mean_abs_d_wf": 0.004249588360953256,
+            "wilc_p_wf": 0.49609375,
+            "unique_mean_d_zl": 0.00314075546108486,
+            "unique_mean_d_wf": 0.0016946288662696152,
+            "unique_wilc_p_wf": 0.6875
+          }
+        }
+      }
+    },
+    "P2": {
+      "PartCoh_LogFOOOF": {
+        "raw": {
+          "eo_on_auroc": 0.72,
+          "eo_off_auroc": 0.736,
+          "eo_on_bal": 0.64,
+          "eo_off_bal": 0.7
+        },
+        "zl": {
+          "eo_on_auroc": 0.7216,
+          "eo_off_auroc": 0.7488,
+          "eo_on_bal": 0.64,
+          "eo_off_bal": 0.7
+        },
+        "wf": {
+          "eo_on_auroc": 0.736,
+          "eo_off_auroc": 0.7616,
+          "eo_on_bal": 0.66,
+          "eo_off_bal": 0.72
+        },
+        "p_wf_vs_raw_eo_on": 0.3568215892053973,
+        "p_wf_vs_raw_eo_off": 0.16991504247876063,
+        "strata": {
+          "HC": {
+            "n_sessions": 25,
+            "n_unique": 25,
+            "mean_d_zl": -0.006328493232019514,
+            "mean_abs_d_zl": 0.013158456908195074,
+            "wilc_p_zl": 0.8948604464530945,
+            "mean_d_wf": -0.01645315930402903,
+            "mean_abs_d_wf": 0.02227186076414622,
+            "wilc_p_wf": 0.4741646647453308
+          },
+          "PD_NonTremulous": {
+            "n_sessions": 41,
+            "n_unique": 22,
+            "mean_d_zl": 0.0010895227858904696,
+            "mean_abs_d_zl": 0.010045064308360682,
+            "wilc_p_zl": 0.16728996442998323,
+            "mean_d_wf": 0.002188221891467251,
+            "mean_abs_d_wf": 0.014653081431662291,
+            "wilc_p_wf": 0.748553222285409
+          },
+          "PD_RestTremor+": {
+            "n_sessions": 9,
+            "n_unique": 6,
+            "mean_d_zl": 0.020631813836067995,
+            "mean_abs_d_zl": 0.025785204175413964,
+            "wilc_p_zl": 0.65234375,
+            "mean_d_wf": 0.020702207519197893,
+            "mean_abs_d_wf": 0.03435574675432334,
+            "wilc_p_wf": 0.91015625,
+            "unique_mean_d_zl": 0.014941461002261897,
+            "unique_mean_d_wf": 0.013518546754960831,
+            "unique_wilc_p_wf": 0.6875
+          }
+        }
+      },
+      "SpectroHelmert_EqualZ": {
+        "raw": {
+          "eo_on_auroc": 0.7648,
+          "eo_off_auroc": 0.7536,
+          "eo_on_bal": 0.68,
+          "eo_off_bal": 0.6000000000000001
+        },
+        "zl": {
+          "eo_on_auroc": 0.7712,
+          "eo_off_auroc": 0.76,
+          "eo_on_bal": 0.66,
+          "eo_off_bal": 0.6000000000000001
+        },
+        "wf": {
+          "eo_on_auroc": 0.7744,
+          "eo_off_auroc": 0.7696000000000001,
+          "eo_on_bal": 0.66,
+          "eo_off_bal": 0.6200000000000001
+        },
+        "p_wf_vs_raw_eo_on": 0.11894052973513243,
+        "p_wf_vs_raw_eo_off": 0.21889055472263869,
+        "strata": {
+          "HC": {
+            "n_sessions": 25,
+            "n_unique": 25,
+            "mean_d_zl": -0.0012540045908466335,
+            "mean_abs_d_zl": 0.0032995771478895298,
+            "wilc_p_zl": 0.8531995415687561,
+            "mean_d_wf": -0.0031392378628310267,
+            "mean_abs_d_wf": 0.0055943954218151785,
+            "wilc_p_wf": 0.3525196313858032
+          },
+          "PD_NonTremulous": {
+            "n_sessions": 41,
+            "n_unique": 22,
+            "mean_d_zl": 0.00038054095206110173,
+            "mean_abs_d_zl": 0.002505925820054306,
+            "wilc_p_zl": 0.27960565184093866,
+            "mean_d_wf": 0.0005569552131151744,
+            "mean_abs_d_wf": 0.0036647476939626914,
+            "wilc_p_wf": 0.7976389600380571
+          },
+          "PD_RestTremor+": {
+            "n_sessions": 9,
+            "n_unique": 6,
+            "mean_d_zl": 0.0036401042204001694,
+            "mean_abs_d_zl": 0.00483146123118084,
+            "wilc_p_zl": 0.42578125,
+            "mean_d_wf": 0.0033297871392875666,
+            "mean_abs_d_wf": 0.0063065861832625565,
+            "wilc_p_wf": 1.0,
+            "unique_mean_d_zl": 0.0027745842395007353,
+            "unique_mean_d_wf": 0.002384490560077418,
+            "unique_wilc_p_wf": 0.84375
+          }
+        }
+      }
+    },
+    "P3": {
+      "PartCoh_LogFOOOF": {
+        "raw": {
+          "eo_on_auroc": 0.7648,
+          "eo_off_auroc": 0.7535999999999999,
+          "eo_on_bal": 0.7,
+          "eo_off_bal": 0.72
+        },
+        "zl": {
+          "eo_on_auroc": 0.7696,
+          "eo_off_auroc": 0.7552,
+          "eo_on_bal": 0.7,
+          "eo_off_bal": 0.72
+        },
+        "wf": {
+          "eo_on_auroc": 0.776,
+          "eo_off_auroc": 0.7615999999999999,
+          "eo_on_bal": 0.7,
+          "eo_off_bal": 0.72
+        },
+        "p_wf_vs_raw_eo_on": 0.05897051474262868,
+        "p_wf_vs_raw_eo_off": 0.4427786106946527,
+        "strata": {
+          "HC": {
+            "n_sessions": 25,
+            "n_unique": 25,
+            "mean_d_zl": -0.0024182578636972544,
+            "mean_abs_d_zl": 0.007274578997470745,
+            "wilc_p_zl": 0.21998637914657593,
+            "mean_d_wf": -0.003704406144908498,
+            "mean_abs_d_wf": 0.013409605700357912,
+            "wilc_p_wf": 0.978915274143219
+          },
+          "PD_NonTremulous": {
+            "n_sessions": 41,
+            "n_unique": 22,
+            "mean_d_zl": -0.00025195727754218165,
+            "mean_abs_d_zl": 0.006489197617692204,
+            "wilc_p_zl": 0.928507554411226,
+            "mean_d_wf": 0.0027932337358451955,
+            "mean_abs_d_wf": 0.010536837186913978,
+            "wilc_p_wf": 0.41828890733086155
+          },
+          "PD_RestTremor+": {
+            "n_sessions": 9,
+            "n_unique": 6,
+            "mean_d_zl": 0.013108910982390276,
+            "mean_abs_d_zl": 0.016404449850197424,
+            "wilc_p_zl": 0.25,
+            "mean_d_wf": 0.020726487409309532,
+            "mean_abs_d_wf": 0.023040165817653207,
+            "wilc_p_wf": 0.30078125,
+            "unique_mean_d_zl": 0.011040716663028869,
+            "unique_mean_d_wf": 0.01655696288247004,
+            "unique_wilc_p_wf": 0.21875
+          }
+        }
+      },
+      "SpectroHelmert_EqualZ": {
+        "raw": {
+          "eo_on_auroc": 0.7808,
+          "eo_off_auroc": 0.7744000000000001,
+          "eo_on_bal": 0.72,
+          "eo_off_bal": 0.6599999999999999
+        },
+        "zl": {
+          "eo_on_auroc": 0.7808,
+          "eo_off_auroc": 0.7744000000000001,
+          "eo_on_bal": 0.72,
+          "eo_off_bal": 0.6599999999999999
+        },
+        "wf": {
+          "eo_on_auroc": 0.7808,
+          "eo_off_auroc": 0.7792,
+          "eo_on_bal": 0.72,
+          "eo_off_bal": 0.6599999999999999
+        },
+        "p_wf_vs_raw_eo_on": 1.0,
+        "p_wf_vs_raw_eo_off": 0.45177411294352826,
+        "strata": {
+          "HC": {
+            "n_sessions": 25,
+            "n_unique": 25,
+            "mean_d_zl": -0.00038472718687115106,
+            "mean_abs_d_zl": 0.001959693050744177,
+            "wilc_p_zl": 0.5601714849472046,
+            "mean_d_wf": -0.0008770566816654723,
+            "mean_abs_d_wf": 0.0033022587843781837,
+            "wilc_p_wf": 0.8739878535270691
+          },
+          "PD_NonTremulous": {
+            "n_sessions": 41,
+            "n_unique": 22,
+            "mean_d_zl": -0.0002450685941183291,
+            "mean_abs_d_zl": 0.0016894337012493949,
+            "wilc_p_zl": 0.6442444748572598,
+            "mean_d_wf": 0.0004308328246628599,
+            "mean_abs_d_wf": 0.0027598253384466505,
+            "wilc_p_wf": 0.4881036754895831
+          },
+          "PD_RestTremor+": {
+            "n_sessions": 9,
+            "n_unique": 6,
+            "mean_d_zl": 0.0023624916345450805,
+            "mean_abs_d_zl": 0.0037490549053315614,
+            "wilc_p_zl": 0.42578125,
+            "mean_d_wf": 0.004050539189943975,
+            "mean_abs_d_wf": 0.005122566092975912,
+            "wilc_p_wf": 0.49609375,
+            "unique_mean_d_zl": 0.0019169951019494859,
+            "unique_mean_d_wf": 0.0031304101923764344,
+            "unique_wilc_p_wf": 0.3125
+          }
+        }
+      }
+    }
+  },
+  "_elapsed_s": 135.56
+}

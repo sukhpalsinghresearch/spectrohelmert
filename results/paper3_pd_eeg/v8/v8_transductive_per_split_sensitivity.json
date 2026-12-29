@@ -1,0 +1,62 @@
+{
+  "Helmert_BW_Huber": {
+    "pooled_75": {
+      "eo_on": 0.7552,
+      "eo_off": 0.7488,
+      "ec_on": 0.7472,
+      "ec_off": 0.7952
+    },
+    "per_split_50": {
+      "eo_on": 0.7504,
+      "eo_off": 0.7504,
+      "ec_on": 0.7455999999999999,
+      "ec_off": 0.7984
+    },
+    "delta_per_split_minus_pooled": {
+      "eo_on": -0.0048,
+      "eo_off": 0.0016,
+      "ec_on": -0.0016,
+      "ec_off": 0.0032
+    }
+  },
+  "TSA_AIRM": {
+    "pooled_75": {
+      "eo_on": 0.49119999999999997,
+      "eo_off": 0.4848,
+      "ec_on": 0.5216000000000001,
+      "ec_off": 0.5344
+    },
+    "per_split_50": {
+      "eo_on": 0.4928,
+      "eo_off": 0.5007999999999999,
+      "ec_on": 0.4992,
+      "ec_off": 0.5216
+    },
+    "delta_per_split_minus_pooled": {
+      "eo_on": 0.0016,
+      "eo_off": 0.016,
+      "ec_on": -0.0224,
+      "ec_off": -0.0128
+    }
+  },
+  "DCT": {
+    "pooled_75": {
+      "eo_on": 0.5711999999999999,
+      "eo_off": 0.5008,
+      "ec_on": 0.5072,
+      "ec_off": 0.48160000000000003
+    },
+    "per_split_50": {
+      "eo_on": 0.568,
+      "eo_off": 0.5007999999999999,
+      "ec_on": 0.5072,
+      "ec_off": 0.4848
+    },
+    "delta_per_split_minus_pooled": {
+      "eo_on": -0.0032,
+      "eo_off": -0.0,
+      "ec_on": 0.0,
+      "ec_off": 0.0032
+    }
+  }
+}

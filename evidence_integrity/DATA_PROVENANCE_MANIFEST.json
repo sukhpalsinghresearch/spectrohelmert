@@ -1,0 +1,655 @@
+{
+  "generated_utc": "2026-12-29T17:11:43.552395+00:00",
+  "audit_date": "2026-12-29",
+  "datasets": {
+    "ds004584": {
+      "name": "Iowa PD/HC Resting-State EO EEG",
+      "version": "1.0.0",
+      "doi": "10.18112/openneuro.ds004584.v1.0.0",
+      "license": "CC0-1.0",
+      "source": "https://openneuro.org/datasets/ds004584",
+      "role": "Primary training / 10-fold CV cohort"
+    },
+    "ds003490": {
+      "name": "UNM PD ON/OFF + HC Resting-State EEG & 3-axis Hand Accelerometer",
+      "version": "1.1.0",
+      "doi": "10.18112/openneuro.ds003490.v1.1.0",
+      "license": "CC0-1.0",
+      "source": "https://openneuro.org/datasets/ds003490",
+      "role": "Frozen external test cohort (EO primary, EC secondary)"
+    },
+    "ds004504": {
+      "name": "AHEPA AD/FTD/HC Resting-State EC EEG",
+      "version": "1.0.8",
+      "doi": "10.18112/openneuro.ds004504.v1.0.8",
+      "license": "CC0-1.0",
+      "source": "https://openneuro.org/datasets/ds004504",
+      "role": "Track-2 non-PD neurodegeneration OOD stress test (19 ch)"
+    }
+  },
+  "exclusions_enforced": [
+    {
+      "dataset": "ds007020",
+      "reason": "100% subject overlap with ds004584 and documented privacy/provenance hazard"
+    },
+    {
+      "dataset": "ds002778",
+      "reason": "Author-documented anti-ML warning regarding cohort/confounding artifacts"
+    }
+  ],
+  "raw_storage_inventory": {
+    "ds004584": {
+      "present_locally": true,
+      "local_path": "<REPO_ROOT>\\work_local\\raw_data\\paper3_pd_eeg\\ds004584",
+      "total_files": 1070,
+      "total_bytes": 3277184107,
+      "set_fdt_files": 298,
+      "set_fdt_bytes": 3077696520,
+      "hash_policy": "Top-level BIDS metadata SHA-256 hashed; 9.35 GB raw .set/.fdt inventoried by count & exact byte sum (avoiding redundant multi-minute re-hash)."
+    },
+    "ds003490": {
+      "present_locally": true,
+      "local_path": "<REPO_ROOT>\\work_local\\raw_data\\paper3_pd_eeg\\ds003490",
+      "total_files": 631,
+      "total_bytes": 6276775442,
+      "set_fdt_files": 150,
+      "set_fdt_bytes": 6273983168,
+      "hash_policy": "Top-level BIDS metadata SHA-256 hashed; 9.35 GB raw .set/.fdt inventoried by count & exact byte sum (avoiding redundant multi-minute re-hash)."
+    },
+    "ds004504": {
+      "present_locally": false,
+      "local_path": null,
+      "disclosure": "OpenNeuro ds004504 v1.0.8 (AHEPA, N=88: 36 AD / 23 FTD / 29 HC, 19 ch EC rest) raw .set/.fdt files were downloaded and processed on Google Colab/Drive (/content/neuro_phd_work/raw_data/paper3_pd_eeg/ds004504/). Verified locally via hashed artifacts v2_manifest_ahepa.csv and v2_t2_19ch_ahepa_EC_P1.pkl."
+    }
+  },
+  "extra_feature_pickles_inventory_no_hash": [
+    {
+      "name": "v2_features_iowa_EO_P2.pkl",
+      "bytes": 335401857
+    },
+    {
+      "name": "v2_features_iowa_EO_P3.pkl",
+      "bytes": 338585344
+    },
+    {
+      "name": "v2_features_unm_EC_P2.pkl",
+      "bytes": 148497264
+    },
+    {
+      "name": "v2_features_unm_EC_P3.pkl",
+      "bytes": 150077736
+    },
+    {
+      "name": "v2_features_unm_EO_P2.pkl",
+      "bytes": 152953245
+    },
+    {
+      "name": "v2_features_unm_EO_P3.pkl",
+      "bytes": 154555457
+    }
+  ],
+  "manifest_forensic_audit": {
+    "iowa": {
+      "rows_recordings": 149,
+      "unique_subjects": 149,
+      "duplicate_subject_session_rows": 0,
+      "unique_subjects_by_group": {
+        "HC": 49,
+        "PD": 100
+      },
+      "recordings_by_group": {
+        "PD": 100,
+        "HC": 49
+      },
+      "online_ref_values": [
+        "Pz"
+      ],
+      "fs_hz_values": [
+        500.0
+      ],
+      "duration_s_range": [
+        120.56,
+        342.7
+      ],
+      "age_stats_unique_subjects": {
+        "mean": 69.32,
+        "sd": 7.97,
+        "min": 48.0,
+        "max": 86.0,
+        "missing": 0
+      },
+      "missing_counts_by_column": {
+        "updrs": 49
+      },
+      "imputation_status": "No patient measurements imputed or synthesized in manifests; missing clinical scores remain explicit NaN."
+    },
+    "unm": {
+      "rows_recordings": 75,
+      "unique_subjects": 50,
+      "duplicate_subject_session_rows": 0,
+      "unique_subjects_by_group": {
+        "HC": 25,
+        "PD": 25
+      },
+      "recordings_by_group": {
+        "PD": 50,
+        "HC": 25
+      },
+      "online_ref_values": [
+        "CPz"
+      ],
+      "fs_hz_values": [
+        500.0
+      ],
+      "duration_s_range": [
+        428.9,
+        971.7
+      ],
+      "age_stats_unique_subjects": {
+        "mean": 69.5,
+        "sd": 9.07,
+        "min": 48.0,
+        "max": 84.0,
+        "missing": 0
+      },
+      "missing_counts_by_column": {
+        "moca": 75,
+        "updrs": 75,
+        "updrs_on": 25,
+        "updrs_off": 25,
+        "ledd_mg": 25,
+        "yrs_since_dx": 25,
+        "handedness": 3
+      },
+      "imputation_status": "No patient measurements imputed or synthesized in manifests; missing clinical scores remain explicit NaN.",
+      "tremor_positive_recordings": 9,
+      "tremor_positive_unique_subjects_all": 6,
+      "tremor_positive_unique_pd_subjects": 6,
+      "tremor_stratum_counts_recordings": {
+        "PD_NonTremulous": 41,
+        "HC": 25,
+        "PD_RestTremor+": 9
+      }
+    },
+    "ahepa": {
+      "rows_recordings": 88,
+      "unique_subjects": 88,
+      "duplicate_subject_session_rows": 0,
+      "unique_subjects_by_group": {
+        "AD": 36,
+        "CN": 29,
+        "FTD": 23
+      },
+      "recordings_by_group": {
+        "AD": 36,
+        "CN": 29,
+        "FTD": 23
+      },
+      "online_ref_values": [
+        "A1 A2"
+      ],
+      "fs_hz_values": [
+        500.0
+      ],
+      "duration_s_range": [
+        307.1,
+        1291.1
+      ],
+      "age_stats_unique_subjects": {
+        "mean": 66.17,
+        "sd": 7.36,
+        "min": 44.0,
+        "max": 79.0,
+        "missing": 0
+      },
+      "missing_counts_by_column": {},
+      "imputation_status": "No patient measurements imputed or synthesized in manifests; missing clinical scores remain explicit NaN."
+    }
+  },
+  "cross_cohort_overlap": {
+    "iowa_vs_unm_subject_id_overlap": 0,
+    "iowa_vs_ahepa_subject_id_overlap": 0,
+    "unm_vs_ahepa_subject_id_overlap": 0,
+    "iowa_vs_unm_raw_id_overlap": 0,
+    "iowa_vs_unm_raw_id_shared_values": [],
+    "note": "Iowa raw_id uses 4-digit IDs (e.g., 1001) whereas UNM raw_id uses 3-digit IDs (e.g., 804); OpenNeuro ds004584 vs ds003490 are distinct sites (University of Iowa vs University of New Mexico)."
+  },
+  "data_taxonomy": {
+    "real_clinical_eeg_recordings": 312,
+    "breakdown": {
+      "Iowa_ds004584_EO": 149,
+      "UNM_ds003490_EO_and_EC_sessions": 75,
+      "AHEPA_ds004504_EC": 88
+    },
+    "total_manifest_records": 312,
+    "synthetic_or_surrogate_data": "200 circular time-shift accelerometer surrogates per UNM PD recording (40 PD sessions with valid EO/EC windows x 200 = 8,000 null realizations, phase-preserving null only; never used as training patients).",
+    "imputed_patient_measurements": 0,
+    "augmented_patient_records_in_eval": 0
+  },
+  "nonfinite_json_entries_count": 0,
+  "nonfinite_entries": [],
+  "documented_statistical_anomalies": [
+    {
+      "id": "ANOM-01",
+      "phenomenon": "Pre-Helmert unregularized Tyler scatter NaN singularity",
+      "evidence": "v9_table4_rankfix_controls.json: pre_helmert_tyler_unreg produced 312/312 NaN across Iowa/UNM/AHEPA due to rank-deficient online-reference covariance (zero row/col -> singular matrix).",
+      "interpretation": "Expected mathematical behavior motivating post-Helmert projection; NOT data corruption."
+    },
+    {
+      "id": "ANOM-02",
+      "phenomenon": "Post-Helmert RPA P3 inverted internal/external AUROC gap",
+      "evidence": "v9_per_split_sensitivity_all_arms_and_rpa.json: Post-Helmert RPA under P3 achieved Iowa OOF 0.602 vs mean external 0.821 (EO-OFF 0.870, EC-OFF 0.837).",
+      "interpretation": "Flagged for careful investigation and conservative reporting in v9: unsupervised source-target Procrustes re-centering aligns covariance geometry across sites, but high external gain (+0.219 above Iowa OOF) on small UNM test sets (n=25 PD/25 HC) reflects variance/shift effects and should NOT be misframed as a calibrated clinical model."
+    },
+    {
+      "id": "ANOM-03",
+      "phenomenon": "CAR + drop-last vs Post-Helmert condition number reversal under shrinkage",
+      "evidence": "v9_table4_rankfix_controls.json: Unregularized (alpha=0.0) Post-Helmert achieves 1.3-4.5x lower kappa than CAR+drop-last; under alpha=0.05 shrinkage, CAR+drop-last achieves lower kappa on Iowa/UNM (581/721 vs 1035/1292).",
+      "interpretation": "Explicitly reported in v9 Table 4 / text to avoid overclaiming universal conditioning dominance."
+    },
+    {
+      "id": "ANOM-04",
+      "phenomenon": "ShallowConvNet inverted polarity after matched affine calibration",
+      "evidence": "v9_matched_calibration_table3.json: ShallowConvNet yielded mean slope a=0.125, intercept b=-0.412, ext bal acc 60.0% (Sn 16-32%, Sp 92-100%).",
+      "interpretation": "Indicates weak/inverted cross-site log-odds alignment under frozen transfer rather than a bug; reported transparently in Table 3 / Table S16."
+    }
+  ],
+  "sha256_inventory": [
+    {
+      "path": "<REPO_ROOT>\\work_local\\raw_data\\paper3_pd_eeg\\ds004584\\.gitattributes",
+      "rel_path": "work_local\\raw_data\\paper3_pd_eeg\\ds004584\\.gitattributes",
+      "category": "raw_bids_metadata:ds004584",
+      "exists": true,
+      "bytes": 385,
+      "sha256": "8a59773996a80c81a8399a9e1f10ae8b1b33b43e66f5c90aad928fc97479564f",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\work_local\\raw_data\\paper3_pd_eeg\\ds004584\\CHANGES",
+      "rel_path": "work_local\\raw_data\\paper3_pd_eeg\\ds004584\\CHANGES",
+      "category": "raw_bids_metadata:ds004584",
+      "exists": true,
+      "bytes": 35,
+      "sha256": "bd60cbafdd8c9e721142415902b44e1e94a11d04e3e97563a3af0a9d487722be",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\work_local\\raw_data\\paper3_pd_eeg\\ds004584\\dataset_description.json",
+      "rel_path": "work_local\\raw_data\\paper3_pd_eeg\\ds004584\\dataset_description.json",
+      "category": "raw_bids_metadata:ds004584",
+      "exists": true,
+      "bytes": 504,
+      "sha256": "fc5928408c4930c142c3b00b0016889f57eab49cfd628ab0cebf958d56cafbb7",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\work_local\\raw_data\\paper3_pd_eeg\\ds004584\\participants.json",
+      "rel_path": "work_local\\raw_data\\paper3_pd_eeg\\ds004584\\participants.json",
+      "category": "raw_bids_metadata:ds004584",
+      "exists": true,
+      "bytes": 615,
+      "sha256": "6913c5b45c2bb8b91325ece6d33c29faf9b25188e9ec0d56a0c6f20a183930f5",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\work_local\\raw_data\\paper3_pd_eeg\\ds004584\\participants.tsv",
+      "rel_path": "work_local\\raw_data\\paper3_pd_eeg\\ds004584\\participants.tsv",
+      "category": "raw_bids_metadata:ds004584",
+      "exists": true,
+      "bytes": 5915,
+      "sha256": "f4ead5d1590e0a8fc2ead9ffc2b653fa65bb685d85fa2f7174f10f44823b5926",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\work_local\\raw_data\\paper3_pd_eeg\\ds004584\\README",
+      "rel_path": "work_local\\raw_data\\paper3_pd_eeg\\ds004584\\README",
+      "category": "raw_bids_metadata:ds004584",
+      "exists": true,
+      "bytes": 259,
+      "sha256": "4b22718f92c91b98f761da43e7f91a0c07bbdc361c1b323606aa3f2bfe1d99d4",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\work_local\\raw_data\\paper3_pd_eeg\\ds004584\\task-Rest_events.json",
+      "rel_path": "work_local\\raw_data\\paper3_pd_eeg\\ds004584\\task-Rest_events.json",
+      "category": "raw_bids_metadata:ds004584",
+      "exists": true,
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\work_local\\raw_data\\paper3_pd_eeg\\ds003490\\.gitattributes",
+      "rel_path": "work_local\\raw_data\\paper3_pd_eeg\\ds003490\\.gitattributes",
+      "category": "raw_bids_metadata:ds003490",
+      "exists": true,
+      "bytes": 284,
+      "sha256": "c255934f64aea785bd4081890da854b8de7f32e3b72d53aafbe1d965e0b8ca8d",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\work_local\\raw_data\\paper3_pd_eeg\\ds003490\\annex-uuid",
+      "rel_path": "work_local\\raw_data\\paper3_pd_eeg\\ds003490\\annex-uuid",
+      "category": "raw_bids_metadata:ds003490",
+      "exists": true,
+      "bytes": 36,
+      "sha256": "a34b969a7fdde4f6b0a9b4e72d3823291455e00680c94b21bc80cda2b86f3c23",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\work_local\\raw_data\\paper3_pd_eeg\\ds003490\\CHANGES",
+      "rel_path": "work_local\\raw_data\\paper3_pd_eeg\\ds003490\\CHANGES",
+      "category": "raw_bids_metadata:ds003490",
+      "exists": true,
+      "bytes": 34,
+      "sha256": "da40213184fd1a5825fdb6e8d8d142eafc53d716e040547e2982a68ac2a90685",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\work_local\\raw_data\\paper3_pd_eeg\\ds003490\\dataset_description.json",
+      "rel_path": "work_local\\raw_data\\paper3_pd_eeg\\ds003490\\dataset_description.json",
+      "category": "raw_bids_metadata:ds003490",
+      "exists": true,
+      "bytes": 306,
+      "sha256": "7315a4df0ab1563c8f4cec40df9ae0445cf712899438cd42d84323a4585cb6e0",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\work_local\\raw_data\\paper3_pd_eeg\\ds003490\\participants.json",
+      "rel_path": "work_local\\raw_data\\paper3_pd_eeg\\ds003490\\participants.json",
+      "category": "raw_bids_metadata:ds003490",
+      "exists": true,
+      "bytes": 476,
+      "sha256": "2332d6f700de79fb5f10047a3cb73a55cb12a4ee4a7792a3965282f79b93887d",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\work_local\\raw_data\\paper3_pd_eeg\\ds003490\\participants.tsv",
+      "rel_path": "work_local\\raw_data\\paper3_pd_eeg\\ds003490\\participants.tsv",
+      "category": "raw_bids_metadata:ds003490",
+      "exists": true,
+      "bytes": 1699,
+      "sha256": "e435a5d9b6906ad7f422847f38cdc3e7d381899a84d451d94828d649a51c3130",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\work_local\\raw_data\\paper3_pd_eeg\\ds003490\\README",
+      "rel_path": "work_local\\raw_data\\paper3_pd_eeg\\ds003490\\README",
+      "category": "raw_bids_metadata:ds003490",
+      "exists": true,
+      "bytes": 820,
+      "sha256": "11d3cfc63b662058bcb8b9142ad9a970188dcd513e58ec1dae602158825f2474",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\checkpoints\\paper3_pd_eeg\\v2_manifest_ahepa.csv",
+      "rel_path": "checkpoints\\paper3_pd_eeg\\v2_manifest_ahepa.csv",
+      "category": "manifest_csv",
+      "exists": true,
+      "bytes": 45772,
+      "sha256": "9b7bce4f4fb95b65c21d2741513c80da75264f02117e88d530b1b17cdbf94467",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\checkpoints\\paper3_pd_eeg\\v2_manifest_iowa.csv",
+      "rel_path": "checkpoints\\paper3_pd_eeg\\v2_manifest_iowa.csv",
+      "category": "manifest_csv",
+      "exists": true,
+      "bytes": 87261,
+      "sha256": "fc9df6cd45649719879d47bd745a9d656c36eef1a27a09d2cd0870b63f7e6c9b",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\checkpoints\\paper3_pd_eeg\\v2_manifest_unm.csv",
+      "rel_path": "checkpoints\\paper3_pd_eeg\\v2_manifest_unm.csv",
+      "category": "manifest_csv",
+      "exists": true,
+      "bytes": 65191,
+      "sha256": "8207c17aa4186a70b5a89c8459e762bea66df2994fc71ee5434d9bc850da2608",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\checkpoints\\paper3_pd_eeg\\v2_features_iowa_EO_P1.pkl",
+      "rel_path": "checkpoints\\paper3_pd_eeg\\v2_features_iowa_EO_P1.pkl",
+      "category": "features_pkl_P1_hash",
+      "exists": true,
+      "bytes": 335768692,
+      "sha256": "b860737951fb53f5ccc79f5cd492ca489fa0bc66b9725ca4d8f39389cac62e26",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\checkpoints\\paper3_pd_eeg\\v2_features_unm_EC_P1.pkl",
+      "rel_path": "checkpoints\\paper3_pd_eeg\\v2_features_unm_EC_P1.pkl",
+      "category": "features_pkl_P1_hash",
+      "exists": true,
+      "bytes": 158385318,
+      "sha256": "e221784ded7547501d756c6f6dae5e1e311cc90187b3509a9a7c7b43261bc41e",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\checkpoints\\paper3_pd_eeg\\v2_features_unm_EO_P1.pkl",
+      "rel_path": "checkpoints\\paper3_pd_eeg\\v2_features_unm_EO_P1.pkl",
+      "category": "features_pkl_P1_hash",
+      "exists": true,
+      "bytes": 166625660,
+      "sha256": "597140265b01c3444844aa2323add4ef663a4add5374d9c4d914062973e8f0ce",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\checkpoints\\paper3_pd_eeg\\v2_t2_19ch_ahepa_EC_P1.pkl",
+      "rel_path": "checkpoints\\paper3_pd_eeg\\v2_t2_19ch_ahepa_EC_P1.pkl",
+      "category": "track2_19ch_pkl",
+      "exists": true,
+      "bytes": 55334137,
+      "sha256": "5df5b84373ac4ee45e76841c6624b27f0d6282da25596fa7eba0c1118a515e0c",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\checkpoints\\paper3_pd_eeg\\v2_t2_19ch_iowa_EO_P1.pkl",
+      "rel_path": "checkpoints\\paper3_pd_eeg\\v2_t2_19ch_iowa_EO_P1.pkl",
+      "category": "track2_19ch_pkl",
+      "exists": true,
+      "bytes": 93690734,
+      "sha256": "2e9b1ac28a30c5c52a125574ce88d5812688ca1bea8e24fa25665a9010281363",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\checkpoints\\paper3_pd_eeg\\v2_t2_19ch_unm_EC_P1.pkl",
+      "rel_path": "checkpoints\\paper3_pd_eeg\\v2_t2_19ch_unm_EC_P1.pkl",
+      "category": "track2_19ch_pkl",
+      "exists": true,
+      "bytes": 43845366,
+      "sha256": "a02e31e8b3ddfae9e822407d6efe14bc760c31266f083dfc308f6372a392bdd1",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\checkpoints\\paper3_pd_eeg\\v2_t2_19ch_unm_EO_P1.pkl",
+      "rel_path": "checkpoints\\paper3_pd_eeg\\v2_t2_19ch_unm_EO_P1.pkl",
+      "category": "track2_19ch_pkl",
+      "exists": true,
+      "bytes": 44342534,
+      "sha256": "8f03123847ee678a86dc455eae811c743ee5500f000101647913618ba4aed5c2",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\checkpoints\\paper3_pd_eeg\\v9_p1_stream1_perfold_logits.npz",
+      "rel_path": "checkpoints\\paper3_pd_eeg\\v9_p1_stream1_perfold_logits.npz",
+      "category": "v9_perfold_logits_npz",
+      "exists": true,
+      "bytes": 11596,
+      "sha256": "53f5580168c1fc9443d6f9004c9ee3451990e43b195590ab3ef30802f49a3386",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\checkpoints\\paper3_pd_eeg\\v2_common_61_channels.json",
+      "rel_path": "checkpoints\\paper3_pd_eeg\\v2_common_61_channels.json",
+      "category": "common_channel_list",
+      "exists": true,
+      "bytes": 523,
+      "sha256": "da96571f1d25c74f454c4b877abd091b80b03465a8afd11b7f03c44ad311b7df",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\results\\paper3_pd_eeg\\v8\\v8_full_precision_ranks_and_holm.json",
+      "rel_path": "results\\paper3_pd_eeg\\v8\\v8_full_precision_ranks_and_holm.json",
+      "category": "v8_result_json",
+      "exists": true,
+      "bytes": 36765,
+      "sha256": "0de6034e92c8c49f5c76b8c18cceab33e76b90dde1429b47263bc87ab019e698",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\results\\paper3_pd_eeg\\v8\\v8_real_helmert_swap.json",
+      "rel_path": "results\\paper3_pd_eeg\\v8\\v8_real_helmert_swap.json",
+      "category": "v8_result_json",
+      "exists": true,
+      "bytes": 1994,
+      "sha256": "2bba27b640abb627aa9925b06efb171c1b6aad1a484a7b537aaf76f519766f0f",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\results\\paper3_pd_eeg\\v8\\v8_track2_ahepa_fixed.json",
+      "rel_path": "results\\paper3_pd_eeg\\v8\\v8_track2_ahepa_fixed.json",
+      "category": "v8_result_json",
+      "exists": true,
+      "bytes": 7275,
+      "sha256": "91a6f69509b845ca98ecfc6b610e7ef7f7d76e1e170db2172e8e14dff85f93e3",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\results\\paper3_pd_eeg\\v8\\v8_transductive_per_split_sensitivity.json",
+      "rel_path": "results\\paper3_pd_eeg\\v8\\v8_transductive_per_split_sensitivity.json",
+      "category": "v8_result_json",
+      "exists": true,
+      "bytes": 1347,
+      "sha256": "5a97fe7ed78282629e5d41d517ff4c0a351be7f64341ba8b49f804b170fb1cc2",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\results\\paper3_pd_eeg\\v8\\v8_tremor_unique_subject.json",
+      "rel_path": "results\\paper3_pd_eeg\\v8\\v8_tremor_unique_subject.json",
+      "category": "v8_result_json",
+      "exists": true,
+      "bytes": 2736,
+      "sha256": "9f0761c3b9035df51647fe52f831a5ac460591ad58ec7e6929dc24fb5c291c13",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\results\\paper3_pd_eeg\\v8\\v8_youden_and_icc_tiers.json",
+      "rel_path": "results\\paper3_pd_eeg\\v8\\v8_youden_and_icc_tiers.json",
+      "category": "v8_result_json",
+      "exists": true,
+      "bytes": 6173,
+      "sha256": "aa51a81a0566081aa7e7c21e0dde86c51cc9d8237275a81ef6bc8876e7c33dd3",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\results\\paper3_pd_eeg\\v9\\v9_matched_calibration_table3.json",
+      "rel_path": "results\\paper3_pd_eeg\\v9\\v9_matched_calibration_table3.json",
+      "category": "v9_result_json",
+      "exists": true,
+      "bytes": 14378,
+      "sha256": "84452691b72396ccdb1c65651443bddb6cfe2c99e9c8a3a6d848aa70c02c62f7",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\results\\paper3_pd_eeg\\v9\\v9_per_split_sensitivity_all_arms_and_rpa.json",
+      "rel_path": "results\\paper3_pd_eeg\\v9\\v9_per_split_sensitivity_all_arms_and_rpa.json",
+      "category": "v9_result_json",
+      "exists": true,
+      "bytes": 6710,
+      "sha256": "e934e00c28126366c446ad61873d3d927e0496bbd98aaa093b3f802ea6f8875f",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\results\\paper3_pd_eeg\\v9\\v9_stream1_ablations_and_tremor_impact.json",
+      "rel_path": "results\\paper3_pd_eeg\\v9\\v9_stream1_ablations_and_tremor_impact.json",
+      "category": "v9_result_json",
+      "exists": true,
+      "bytes": 14461,
+      "sha256": "e2d5692676636ab6c7d3fbab4c96bed523d657e6a6f8de09d079e09d339633dd",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\results\\paper3_pd_eeg\\v9\\v9_table4_rankfix_controls.json",
+      "rel_path": "results\\paper3_pd_eeg\\v9\\v9_table4_rankfix_controls.json",
+      "category": "v9_result_json",
+      "exists": true,
+      "bytes": 5075,
+      "sha256": "def945b2a55120aa69360557cb394074def594fe9a0725938f5486997469a103",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\results\\paper3_pd_eeg\\v9\\v9_true_perfold_stream1_cvplus.json",
+      "rel_path": "results\\paper3_pd_eeg\\v9\\v9_true_perfold_stream1_cvplus.json",
+      "category": "v9_result_json",
+      "exists": true,
+      "bytes": 13518,
+      "sha256": "b9a884b778df8b076828fc241f154b9f68c1bde260d0b1f0305018aaa9f92e91",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\PAPER3_JNE_V9_FINAL_PACKAGE\\paper3_spectrohelmert_jne_v9.pdf",
+      "rel_path": "PAPER3_JNE_V9_FINAL_PACKAGE\\paper3_spectrohelmert_jne_v9.pdf",
+      "category": "v9_final_package",
+      "exists": true,
+      "bytes": 739657,
+      "sha256": "f3ca8265d200d99253a70262e093a7e8dea2ebe7dfc9a4abb848b73d5f2f37a2",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\PAPER3_JNE_V9_FINAL_PACKAGE\\paper3_spectrohelmert_jne_v9.tex",
+      "rel_path": "PAPER3_JNE_V9_FINAL_PACKAGE\\paper3_spectrohelmert_jne_v9.tex",
+      "category": "v9_final_package",
+      "exists": true,
+      "bytes": 73353,
+      "sha256": "c058d2e4f5daa3d08b5d47e0d191fb5aad8f119af370af185449c403471b140c",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\PAPER3_JNE_V9_FINAL_PACKAGE\\supplementary_paper3_jne_v9.pdf",
+      "rel_path": "PAPER3_JNE_V9_FINAL_PACKAGE\\supplementary_paper3_jne_v9.pdf",
+      "category": "v9_final_package",
+      "exists": true,
+      "bytes": 349124,
+      "sha256": "4ab3d8c2b0b682442b10b729a48dfe0d972b72f3abec797b12bb5bc5a301bfbf",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\PAPER3_JNE_V9_FINAL_PACKAGE\\supplementary_paper3_jne_v9.tex",
+      "rel_path": "PAPER3_JNE_V9_FINAL_PACKAGE\\supplementary_paper3_jne_v9.tex",
+      "category": "v9_final_package",
+      "exists": true,
+      "bytes": 38822,
+      "sha256": "cd2c9635935ac926c1a41877cb6fbd2f3e782ade1e7c87394e9a0a60c7c5103d",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\PAPER3_JNE_V9_FINAL_PACKAGE\\references.bib",
+      "rel_path": "PAPER3_JNE_V9_FINAL_PACKAGE\\references.bib",
+      "category": "v9_final_package",
+      "exists": true,
+      "bytes": 20561,
+      "sha256": "1e9d181a37fa4f93c7f4ffefddd71c45b6b7a92ac8a0016ca3c25bb6bde0699c",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\PAPER3_JNE_V9_FINAL_PACKAGE\\Paper3_SpectroHelmert_JNE_v9_Overleaf.zip",
+      "rel_path": "PAPER3_JNE_V9_FINAL_PACKAGE\\Paper3_SpectroHelmert_JNE_v9_Overleaf.zip",
+      "category": "v9_final_package",
+      "exists": true,
+      "bytes": 750539,
+      "sha256": "0f29131351b8e748df20faa5eaaae983eacbfbbd4f0cc6de236786918ce88510",
+      "notes": ""
+    },
+    {
+      "path": "<REPO_ROOT>\\PAPER3_JNE_V9_FINAL_PACKAGE\\GA_SpectroHelmert_JNE.png",
+      "rel_path": "PAPER3_JNE_V9_FINAL_PACKAGE\\GA_SpectroHelmert_JNE.png",
+      "category": "v9_final_package",
+      "exists": true,
+      "bytes": 538512,
+      "sha256": "3bd7dff902ca80bb4716f889748250afecb8b6e60a7a580d4c71dc6e225f5bb2",
+      "notes": ""
+    }
+  ]
+}

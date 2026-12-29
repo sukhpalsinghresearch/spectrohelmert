@@ -1,0 +1,21 @@
+{
+  "n_valid": 149,
+  "r2_ref_median": 0.9842760584894916,
+  "apexp_pearson_r": 0.7392768331320376,
+  "apexp_spearman_rho": 0.8008888082713586,
+  "apexp_mae": 0.17912840654329848,
+  "apoff_pearson_r": 0.799428987328455,
+  "apoff_spearman_rho": 0.8005042626519135,
+  "apexp_ours_mean": 1.1997285051277513,
+  "apexp_ref_mean": 1.273447359030737,
+  "hc_n": 49,
+  "hc_age_span_yr": 34.0,
+  "hc_age_sd_yr": 7.61806169216148,
+  "hc_slope_ours_per_yr": 0.0009428075503624887,
+  "hc_slope_ours_p": 0.8936004722913575,
+  "hc_slope_ref_per_yr": -0.005343438000206271,
+  "hc_slope_ref_p": 0.3977876199645486,
+  "all_slope_ref_per_yr": -0.004248966444624011,
+  "all_slope_ref_p": 0.21649982521395375,
+  "leroy_2025_ref_slope": -0.0035
+}

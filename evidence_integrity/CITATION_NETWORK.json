@@ -1,0 +1,1978 @@
+{
+  "generated_utc": "2026-12-29T17:18:42.930683+00:00",
+  "audit_date": "2026-12-29",
+  "node_count": 70,
+  "edge_count_directed": 139,
+  "connected_components_count": 8,
+  "largest_component_size": 63,
+  "isolated_nodes": [
+    "REF_TYLER1987",
+    "REF_BURG1975",
+    "NEW_2026_63538",
+    "T3_11",
+    "T3_04",
+    "REF_HJORTH1975",
+    "REF_COLLINS2024"
+  ],
+  "stream_counts": {
+    "PD_EEG_Clinical_DL_Benchmarks": 36,
+    "Connectivity_Tremor": 5,
+    "Spectral_Aperiodic": 16,
+    "Riemannian_Geometry_Transport": 10,
+    "Conformal_Reliability": 3
+  },
+  "cross_stream_edge_count": 52,
+  "cross_stream_pair_counts": {
+    "PD_EEG_Clinical_DL_Benchmarks <-> Spectral_Aperiodic": 40,
+    "PD_EEG_Clinical_DL_Benchmarks <-> Riemannian_Geometry_Transport": 7,
+    "Connectivity_Tremor <-> PD_EEG_Clinical_DL_Benchmarks": 2,
+    "Conformal_Reliability <-> PD_EEG_Clinical_DL_Benchmarks": 2,
+    "Connectivity_Tremor <-> Spectral_Aperiodic": 1
+  },
+  "top_15_hubs": [
+    {
+      "id": "W3110151578",
+      "label": "T3_43",
+      "role": "v9_cited_ref",
+      "stream": "Spectral_Aperiodic",
+      "year": 2020,
+      "doi": "10.1038/s41593-020-00744-x",
+      "venue": "Nature Neuroscience",
+      "title": "Parameterizing neural power spectra into periodic and aperiodic components",
+      "global_cited_by": 2857,
+      "in_degree_internal": 24,
+      "out_degree_internal": 2
+    },
+    {
+      "id": "W2559463885",
+      "label": "REF_LAWHERN2018",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2018,
+      "doi": "10.1088/1741-2552/aace8c",
+      "venue": "Journal of Neural Engineering",
+      "title": "EEGNet: a compact convolutional neural network for EEG-based brain--computer interfaces",
+      "global_cited_by": 6883,
+      "in_degree_internal": 11,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W4225406304",
+      "label": "NEW_2022_06304",
+      "role": "discovered_candidate",
+      "stream": "Spectral_Aperiodic",
+      "year": 2022,
+      "doi": "10.1016/j.dcn.2022.101076",
+      "venue": "Developmental Cognitive Neuroscience",
+      "title": "Periodic and aperiodic neural activity displays age-dependent changes across early-to-middle childhood",
+      "global_cited_by": 250,
+      "in_degree_internal": 7,
+      "out_degree_internal": 5
+    },
+    {
+      "id": "W2741907166",
+      "label": "REF_SCHIRRMEISTER2017",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2017,
+      "doi": "10.1002/hbm.23730",
+      "venue": "Human Brain Mapping",
+      "title": "Deep learning with convolutional neural networks for EEG decoding and visualization",
+      "global_cited_by": 5002,
+      "in_degree_internal": 10,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W4225828198",
+      "label": "T3_37",
+      "role": "v9_cited_ref",
+      "stream": "Spectral_Aperiodic",
+      "year": 2022,
+      "doi": "10.1007/s12021-022-09581-8",
+      "venue": "Neuroinformatics",
+      "title": "Separating neural oscillations from aperiodic $1/f$ activity: challenges and recommendations",
+      "global_cited_by": 336,
+      "in_degree_internal": 6,
+      "out_degree_internal": 3
+    },
+    {
+      "id": "W2914237854",
+      "label": "REF_ICLABEL2019",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2019,
+      "doi": "10.1016/j.neuroimage.2019.05.026",
+      "venue": "NeuroImage",
+      "title": "ICLabel: an automated electroencephalographic independent component classifier, dataset, and website",
+      "global_cited_by": 2882,
+      "in_degree_internal": 9,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W2980725994",
+      "label": "NEW_2019_25994",
+      "role": "discovered_candidate",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2019,
+      "doi": "10.1152/jn.00388.2019",
+      "venue": "Journal of Neurophysiology",
+      "title": "EEG power spectral slope differs by ADHD status and stimulant medication exposure in early childhood",
+      "global_cited_by": 244,
+      "in_degree_internal": 8,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W4295735907",
+      "label": "NEW_2022_35907",
+      "role": "discovered_candidate",
+      "stream": "Spectral_Aperiodic",
+      "year": 2022,
+      "doi": "10.1016/j.neurobiolaging.2022.09.003",
+      "venue": "Neurobiology of Aging",
+      "title": "Do age-related differences in aperiodic neural activity explain differences in resting EEG alpha?",
+      "global_cited_by": 184,
+      "in_degree_internal": 8,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W7127121743",
+      "label": "NEW_2026_21743",
+      "role": "discovered_candidate",
+      "stream": "Spectral_Aperiodic",
+      "year": 2026,
+      "doi": "10.64898/2026.01.29.702285",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "title": "Non-Neural Sources Systematically Impact Aperiodic EEG Activity",
+      "global_cited_by": 5,
+      "in_degree_internal": 0,
+      "out_degree_internal": 9
+    },
+    {
+      "id": "W4409203025",
+      "label": "NEW_2025_03025",
+      "role": "discovered_candidate",
+      "stream": "Spectral_Aperiodic",
+      "year": 2025,
+      "doi": "10.1016/j.neurobiolaging.2025.03.013",
+      "venue": "Neurobiology of Aging",
+      "title": "Lower aperiodic EEG activity is associated with reduced verbal fluency performance across adulthood",
+      "global_cited_by": 13,
+      "in_degree_internal": 2,
+      "out_degree_internal": 6
+    },
+    {
+      "id": "W4391924280",
+      "label": "NEW_2024_24280",
+      "role": "discovered_candidate",
+      "stream": "Spectral_Aperiodic",
+      "year": 2024,
+      "doi": "10.1038/s41467-024-45922-8",
+      "venue": "Nature Communications",
+      "title": "A neurophysiological basis for aperiodic EEG and the background spectral trend",
+      "global_cited_by": 239,
+      "in_degree_internal": 6,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W4389775836",
+      "label": "NEW_2023_75836",
+      "role": "discovered_candidate",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2023,
+      "doi": "10.1093/cercor/bhad482",
+      "venue": "Cerebral Cortex",
+      "title": "Test-retest reliability of spectral parameterization by 1/ f characterization using SpecParam",
+      "global_cited_by": 41,
+      "in_degree_internal": 4,
+      "out_degree_internal": 3
+    },
+    {
+      "id": "W4402735052",
+      "label": "NEW_2024_35052",
+      "role": "discovered_candidate",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2024,
+      "doi": "10.1016/j.clinph.2024.09.019",
+      "venue": "Clinical Neurophysiology",
+      "title": "ComBat models for harmonization of resting-state EEG features in multisite studies",
+      "global_cited_by": 26,
+      "in_degree_internal": 0,
+      "out_degree_internal": 7
+    },
+    {
+      "id": "W7125586826",
+      "label": "NEW_2026_86826",
+      "role": "discovered_candidate",
+      "stream": "Spectral_Aperiodic",
+      "year": 2026,
+      "doi": "10.64898/2026.01.20.26343832",
+      "venue": "medRxiv",
+      "title": "Increased aperiodic offset and heightened alpha power characterize resting-state EEG activity in Parkinson\u2019s disease",
+      "global_cited_by": 1,
+      "in_degree_internal": 0,
+      "out_degree_internal": 7
+    },
+    {
+      "id": "W7223200181",
+      "label": "NEW_2026_00181",
+      "role": "discovered_candidate",
+      "stream": "Spectral_Aperiodic",
+      "year": 2026,
+      "doi": "10.1523/jneurosci.1306-26.2026",
+      "venue": "Journal of Neuroscience",
+      "title": "Aperiodic EEG Activity Is a Domain-Specific Marker of Attentional Aging in Neurotypical Adults",
+      "global_cited_by": 2,
+      "in_degree_internal": 0,
+      "out_degree_internal": 6
+    }
+  ],
+  "nodes": [
+    {
+      "id": "W7125373859",
+      "label": "T3_01",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2026,
+      "doi": "10.1038/s41531-025-01240-4",
+      "venue": "npj Parkinson's Disease",
+      "title": "Magnetoencephalography-based prediction of longitudinal symptom progression in Parkinson's disease",
+      "global_cited_by": 9,
+      "in_degree_internal": 1,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W7138911545",
+      "label": "T3_04",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2026,
+      "doi": "10.1038/s41531-026-01320-z",
+      "venue": "npj Parkinson's Disease",
+      "title": "Altered wakeful theta activity characterizes levodopa-induced dyskinesia in Parkinson's disease",
+      "global_cited_by": 3,
+      "in_degree_internal": 0,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W7214752306",
+      "label": "T3_06",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2026,
+      "doi": "10.3389/fninf.2026.1930795",
+      "venue": "Frontiers in Neuroinformatics",
+      "title": "Window leakage in clinical EEG machine learning: matched subject-independent evaluation across ADHD and Parkinson cohorts",
+      "global_cited_by": 2,
+      "in_degree_internal": 0,
+      "out_degree_internal": 4
+    },
+    {
+      "id": "W7212066972",
+      "label": "T3_10",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2026,
+      "doi": "10.3389/fnagi.2026.1924167",
+      "venue": "Frontiers in Aging Neuroscience",
+      "title": "MIL-O-PD: a two-stage multiple instance learning and heuristic optimization framework for unpaired multimodal Parkinson's diagnosis",
+      "global_cited_by": 0,
+      "in_degree_internal": 0,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W7165860852",
+      "label": "T3_11",
+      "role": "v9_cited_ref",
+      "stream": "Connectivity_Tremor",
+      "year": 2026,
+      "doi": "10.3389/fneur.2026.1841473",
+      "venue": "Frontiers in Neurology",
+      "title": "Distinct medication-state modulation of motor-cortical low-beta power in tremor-dominant and postural instability/gait difficulty Parkinson's disease: a source-space resting-state EEG study",
+      "global_cited_by": 0,
+      "in_degree_internal": 0,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W7225320890",
+      "label": "T3_13",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2026,
+      "doi": "10.1088/1741-2552/aebe69",
+      "venue": "Journal of Neural Engineering",
+      "title": "Comprehensive benchmarking of EEG biomarkers for Parkinson's disease: robustness, reliability, and clinical discriminability across multiple datasets",
+      "global_cited_by": 0,
+      "in_degree_internal": 0,
+      "out_degree_internal": 4
+    },
+    {
+      "id": "W7150933815",
+      "label": "T3_14",
+      "role": "v9_cited_ref",
+      "stream": "Connectivity_Tremor",
+      "year": 2026,
+      "doi": "10.1109/tnsre.2026.3680897",
+      "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+      "title": "Decomposed transfer entropy for EEG brain networks: Parkinson's disease and dopaminergic modulation",
+      "global_cited_by": 0,
+      "in_degree_internal": 0,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W4408100076",
+      "label": "T3_17",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2025,
+      "doi": "10.1109/tnsre.2025.3547616",
+      "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+      "title": "The more, the better? Evaluating the role of EEG preprocessing for deep learning applications",
+      "global_cited_by": 37,
+      "in_degree_internal": 0,
+      "out_degree_internal": 3
+    },
+    {
+      "id": "W4415667389",
+      "label": "T3_19",
+      "role": "v9_cited_ref",
+      "stream": "Spectral_Aperiodic",
+      "year": 2025,
+      "doi": "10.1016/j.ebiom.2025.105988",
+      "venue": "eBioMedicine",
+      "title": "Beyond beta rhythms: subthalamic aperiodic broadband power scales with Parkinson's disease severity -- a cross-sectional multicentre study",
+      "global_cited_by": 28,
+      "in_degree_internal": 1,
+      "out_degree_internal": 2
+    },
+    {
+      "id": "W4409376766",
+      "label": "T3_20",
+      "role": "v9_cited_ref",
+      "stream": "Spectral_Aperiodic",
+      "year": 2025,
+      "doi": "10.3389/fnagi.2025.1540040",
+      "venue": "Frontiers in Aging Neuroscience",
+      "title": "Normative characterization of age-related periodic and aperiodic activity in resting-state real-world clinical EEG recordings",
+      "global_cited_by": 26,
+      "in_degree_internal": 2,
+      "out_degree_internal": 3
+    },
+    {
+      "id": "W4417322582",
+      "label": "T3_23",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2025,
+      "doi": "10.1038/s41598-025-28070-x",
+      "venue": "Scientific Reports",
+      "title": "NeuroFusionNet: a hybrid EEG feature fusion framework for accurate and explainable Alzheimer's disease detection",
+      "global_cited_by": 19,
+      "in_degree_internal": 1,
+      "out_degree_internal": 3
+    },
+    {
+      "id": "W4408162324",
+      "label": "T3_24",
+      "role": "v9_cited_ref",
+      "stream": "Connectivity_Tremor",
+      "year": 2025,
+      "doi": "10.1002/mds.30165",
+      "venue": "Movement Disorders",
+      "title": "Oscillatory coupling between thalamus, cerebellum, and motor cortex in essential tremor",
+      "global_cited_by": 18,
+      "in_degree_internal": 0,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W4390539277",
+      "label": "T3_30",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2024,
+      "doi": "10.1038/s41531-023-00602-0",
+      "venue": "npj Parkinson's Disease",
+      "title": "Resting-state EEG measures cognitive impairment in Parkinson's disease",
+      "global_cited_by": 80,
+      "in_degree_internal": 3,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W4401322011",
+      "label": "T3_31",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2024,
+      "doi": "10.1016/j.ebiom.2024.105259",
+      "venue": "eBioMedicine",
+      "title": "Machine learning of brain-specific biomarkers from EEG",
+      "global_cited_by": 55,
+      "in_degree_internal": 1,
+      "out_degree_internal": 4
+    },
+    {
+      "id": "W4378528024",
+      "label": "T3_34",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2023,
+      "doi": "10.3390/data8060095",
+      "venue": "Data",
+      "title": "A dataset of scalp EEG recordings of Alzheimer's disease, frontotemporal dementia and healthy subjects from routine EEG",
+      "global_cited_by": 498,
+      "in_degree_internal": 2,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W4225828198",
+      "label": "T3_37",
+      "role": "v9_cited_ref",
+      "stream": "Spectral_Aperiodic",
+      "year": 2022,
+      "doi": "10.1007/s12021-022-09581-8",
+      "venue": "Neuroinformatics",
+      "title": "Separating neural oscillations from aperiodic $1/f$ activity: challenges and recommendations",
+      "global_cited_by": 336,
+      "in_degree_internal": 6,
+      "out_degree_internal": 3
+    },
+    {
+      "id": "W4310612975",
+      "label": "T3_40",
+      "role": "v9_cited_ref",
+      "stream": "Riemannian_Geometry_Transport",
+      "year": 2022,
+      "doi": "10.3389/fnhum.2022.1049985",
+      "venue": "Frontiers in Human Neuroscience",
+      "title": "Tangent space alignment: transfer learning for brain--computer interface",
+      "global_cited_by": 44,
+      "in_degree_internal": 1,
+      "out_degree_internal": 2
+    },
+    {
+      "id": "W4226379893",
+      "label": "T3_41",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2022,
+      "doi": "10.3389/fnagi.2022.846017",
+      "venue": "Frontiers in Aging Neuroscience",
+      "title": "Dopaminergic modulation of local non-oscillatory activity and global-network properties in Parkinson's disease: an EEG study",
+      "global_cited_by": 36,
+      "in_degree_internal": 1,
+      "out_degree_internal": 3
+    },
+    {
+      "id": "W3110151578",
+      "label": "T3_43",
+      "role": "v9_cited_ref",
+      "stream": "Spectral_Aperiodic",
+      "year": 2020,
+      "doi": "10.1038/s41593-020-00744-x",
+      "venue": "Nature Neuroscience",
+      "title": "Parameterizing neural power spectra into periodic and aperiodic components",
+      "global_cited_by": 2857,
+      "in_degree_internal": 24,
+      "out_degree_internal": 2
+    },
+    {
+      "id": "W3027507201",
+      "label": "T3_44",
+      "role": "v9_cited_ref",
+      "stream": "Riemannian_Geometry_Transport",
+      "year": 2020,
+      "doi": "10.1016/j.neuroimage.2020.116893",
+      "venue": "NeuroImage",
+      "title": "Predictive regression modeling with MEG/EEG: from source power to signals and cognitive states",
+      "global_cited_by": 105,
+      "in_degree_internal": 1,
+      "out_degree_internal": 2
+    },
+    {
+      "id": "W2077491345",
+      "label": "REF_NOLTE2004",
+      "role": "v9_cited_ref",
+      "stream": "Connectivity_Tremor",
+      "year": 2004,
+      "doi": "10.1016/j.clinph.2004.04.029",
+      "venue": "Clinical Neurophysiology",
+      "title": "Identifying true brain interaction from EEG data using the imaginary part of coherency",
+      "global_cited_by": 2042,
+      "in_degree_internal": 2,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W2099610690",
+      "label": "REF_NOLTE2008",
+      "role": "v9_cited_ref",
+      "stream": "Connectivity_Tremor",
+      "year": 2008,
+      "doi": "10.1103/physrevlett.100.234101",
+      "venue": "Physical Review Letters",
+      "title": "Robustly estimating the flow direction of information in complex physical systems",
+      "global_cited_by": 669,
+      "in_degree_internal": 0,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W2771202495",
+      "label": "REF_BHATIA2019",
+      "role": "v9_cited_ref",
+      "stream": "Riemannian_Geometry_Transport",
+      "year": 2019,
+      "doi": "10.1016/j.exmath.2018.01.002",
+      "venue": "Expositiones Mathematicae",
+      "title": "On the Bures--Wasserstein distance between positive definite matrices",
+      "global_cited_by": 611,
+      "in_degree_internal": 3,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W2943913950",
+      "label": "REF_BARBER2021",
+      "role": "v9_cited_ref",
+      "stream": "Conformal_Reliability",
+      "year": 2021,
+      "doi": "10.1214/20-aos1965",
+      "venue": "The Annals of Statistics",
+      "title": "Predictive inference with the jackknife+",
+      "global_cited_by": 904,
+      "in_degree_internal": 0,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W2559463885",
+      "label": "REF_LAWHERN2018",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2018,
+      "doi": "10.1088/1741-2552/aace8c",
+      "venue": "Journal of Neural Engineering",
+      "title": "EEGNet: a compact convolutional neural network for EEG-based brain--computer interfaces",
+      "global_cited_by": 6883,
+      "in_degree_internal": 11,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W2741907166",
+      "label": "REF_SCHIRRMEISTER2017",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2017,
+      "doi": "10.1002/hbm.23730",
+      "venue": "Human Brain Mapping",
+      "title": "Deep learning with convolutional neural networks for EEG decoding and visualization",
+      "global_cited_by": 5002,
+      "in_degree_internal": 10,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W2599251041",
+      "label": "REF_JAS2017",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2017,
+      "doi": "10.1016/j.neuroimage.2017.06.030",
+      "venue": "NeuroImage",
+      "title": "Autoreject: automated artifact rejection for MEG and EEG data",
+      "global_cited_by": 787,
+      "in_degree_internal": 4,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W2914237854",
+      "label": "REF_ICLABEL2019",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2019,
+      "doi": "10.1016/j.neuroimage.2019.05.026",
+      "venue": "NeuroImage",
+      "title": "ICLabel: an automated electroencephalographic independent component classifier, dataset, and website",
+      "global_cited_by": 2882,
+      "in_degree_internal": 9,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W4394857110",
+      "label": "REF_COLLINS2024",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2024,
+      "doi": "10.1136/bmj-2023-078378",
+      "venue": "BMJ",
+      "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods",
+      "global_cited_by": 10287,
+      "in_degree_internal": 0,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W2327037637",
+      "label": "REF_KOONLI2016",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2016,
+      "doi": "10.1016/j.jcm.2016.02.012",
+      "venue": "Journal of Chiropractic Medicine",
+      "title": "A guideline of selecting and reporting intraclass correlation coefficients for reliability research",
+      "global_cited_by": 37113,
+      "in_degree_internal": 1,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W2008418230",
+      "label": "REF_TYLER1987",
+      "role": "v9_cited_ref",
+      "stream": "Riemannian_Geometry_Transport",
+      "year": 1987,
+      "doi": "10.1214/aos/1176350263",
+      "venue": "The Annals of Statistics",
+      "title": "A distribution-free $M$-estimator of multivariate scatter",
+      "global_cited_by": 782,
+      "in_degree_internal": 0,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W2980175514",
+      "label": "REF_CHAIBUBNETO2019",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2019,
+      "doi": "10.1038/s41746-019-0178-x",
+      "venue": "npj Digital Medicine",
+      "title": "Detecting the impact of subject characteristics on machine learning-based diagnostic applications",
+      "global_cited_by": 132,
+      "in_degree_internal": 1,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W2952657556",
+      "label": "REF_CHAIBUBNETO2019KDD",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2019,
+      "doi": "10.1145/3292500.3330903",
+      "venue": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery \\& Data Mining",
+      "title": "A permutation approach to assess confounding in machine learning applications for digital health",
+      "global_cited_by": 18,
+      "in_degree_internal": 1,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W3148095804",
+      "label": "REF_MANE2021",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2021,
+      "doi": "10.48550/arxiv.2104.01233",
+      "venue": "",
+      "title": "FBCNet: a multi-view convolutional neural network for brain--computer interface",
+      "global_cited_by": 412,
+      "in_degree_internal": 1,
+      "out_degree_internal": 2
+    },
+    {
+      "id": "W1968862168",
+      "label": "REF_BURG1975",
+      "role": "v9_cited_ref",
+      "stream": "Spectral_Aperiodic",
+      "year": 1975,
+      "doi": null,
+      "venue": "",
+      "title": "Maximum entropy spectral analysis",
+      "global_cited_by": 28,
+      "in_degree_internal": 0,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W7225331718",
+      "label": "JNE_KUMAR2026",
+      "role": "v9_cited_ref",
+      "stream": "Conformal_Reliability",
+      "year": 2026,
+      "doi": "10.1088/1741-2552/aebe6a",
+      "venue": "Journal of Neural Engineering",
+      "title": "Coverage collapse and deceptive calibration in EEG fatigue monitoring: a cross-dataset audit under within-session and cross-subject shift",
+      "global_cited_by": 1,
+      "in_degree_internal": 0,
+      "out_degree_internal": 3
+    },
+    {
+      "id": "W7234272633",
+      "label": "JNE_NILSSON2026",
+      "role": "v9_cited_ref",
+      "stream": "Riemannian_Geometry_Transport",
+      "year": 2026,
+      "doi": "10.1088/1741-2552/aec2aa",
+      "venue": "Journal of Neural Engineering",
+      "title": "Comparison and extension of the Riemannian Procrustes analysis and tangent space alignment transfer learning methods",
+      "global_cited_by": 0,
+      "in_degree_internal": 0,
+      "out_degree_internal": 2
+    },
+    {
+      "id": "W4411476838",
+      "label": "JNE_DENOYER2025",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2025,
+      "doi": "10.1088/1741-2552/ade6a9",
+      "venue": "Journal of Neural Engineering",
+      "title": "Deep learning on high-density EEG during a cognitive task distinguishes patients with Parkinson's disease from healthy controls",
+      "global_cited_by": 1,
+      "in_degree_internal": 0,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W4407265549",
+      "label": "JNE_BAKAS2025",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2025,
+      "doi": "10.1088/1741-2552/adb336",
+      "venue": "Journal of Neural Engineering",
+      "title": "Latent alignment in deep learning models for EEG decoding",
+      "global_cited_by": 26,
+      "in_degree_internal": 1,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W4401010041",
+      "label": "JNE_KREMER2024",
+      "role": "v9_cited_ref",
+      "stream": "Riemannian_Geometry_Transport",
+      "year": 2024,
+      "doi": "10.1088/1741-2552/ad680b",
+      "venue": "Journal of Neural Engineering",
+      "title": "Predicting cognitive load with EEG using Riemannian geometry-based features",
+      "global_cited_by": 4,
+      "in_degree_internal": 0,
+      "out_degree_internal": 3
+    },
+    {
+      "id": "W4388934203",
+      "label": "JNE_KE2023",
+      "role": "v9_cited_ref",
+      "stream": "Spectral_Aperiodic",
+      "year": 2023,
+      "doi": "10.1088/1741-2552/ad0f3d",
+      "venue": "Journal of Neural Engineering",
+      "title": "Enhancing EEG-based cross-day mental workload classification using periodic component of power spectrum",
+      "global_cited_by": 11,
+      "in_degree_internal": 0,
+      "out_degree_internal": 3
+    },
+    {
+      "id": "W4386630563",
+      "label": "JNE_AVERNA2023",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2023,
+      "doi": "10.1088/1741-2552/acf8fa",
+      "venue": "Journal of Neural Engineering",
+      "title": "Entropy and fractal analysis of brain-related neurophysiological signals in Alzheimer's and Parkinson's disease",
+      "global_cited_by": 47,
+      "in_degree_internal": 0,
+      "out_degree_internal": 2
+    },
+    {
+      "id": "W4319303360",
+      "label": "JNE_SIBILANO2023",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2023,
+      "doi": "10.1088/1741-2552/acb96e",
+      "venue": "Journal of Neural Engineering",
+      "title": "An attention-based deep learning approach for the classification of subjective cognitive decline and mild cognitive impairment using resting-state EEG",
+      "global_cited_by": 88,
+      "in_degree_internal": 0,
+      "out_degree_internal": 3
+    },
+    {
+      "id": "W2109100179",
+      "label": "REF_HJORTH1975",
+      "role": "v9_cited_ref",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 1975,
+      "doi": "10.1016/0013-4694(75)90056-5",
+      "venue": "Electroencephalography and Clinical Neurophysiology",
+      "title": "An on-line transformation of EEG scalp potentials into orthogonal source derivations",
+      "global_cited_by": 1115,
+      "in_degree_internal": 0,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W1553101044",
+      "label": "REF_VOVK2005",
+      "role": "v9_cited_ref",
+      "stream": "Conformal_Reliability",
+      "year": 2005,
+      "doi": "10.1007/b106715",
+      "venue": "Springer",
+      "title": "Algorithmic Learning in a Random World",
+      "global_cited_by": 4904,
+      "in_degree_internal": 2,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W2906104384",
+      "label": "NEW_2018_04384",
+      "role": "discovered_candidate",
+      "stream": "Riemannian_Geometry_Transport",
+      "year": 2018,
+      "doi": "10.1109/tbme.2018.2889705",
+      "venue": "IEEE Transactions on Biomedical Engineering",
+      "title": "Riemannian Procrustes Analysis: Transfer Learning for Brain\u2013Computer Interfaces",
+      "global_cited_by": 326,
+      "in_degree_internal": 5,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W4396619951",
+      "label": "NEW_2024_19951",
+      "role": "discovered_candidate",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2024,
+      "doi": "10.3389/fnins.2024.1373515",
+      "venue": "Frontiers in Neuroscience",
+      "title": "Data leakage in deep learning studies of translational EEG",
+      "global_cited_by": 279,
+      "in_degree_internal": 1,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W3171402261",
+      "label": "NEW_2021_02261",
+      "role": "discovered_candidate",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2021,
+      "doi": "10.1016/j.dcn.2021.100969",
+      "venue": "Developmental Cognitive Neuroscience",
+      "title": "The development of theta and alpha neural oscillations from ages 3 to 24 years",
+      "global_cited_by": 266,
+      "in_degree_internal": 3,
+      "out_degree_internal": 2
+    },
+    {
+      "id": "W4225406304",
+      "label": "NEW_2022_06304",
+      "role": "discovered_candidate",
+      "stream": "Spectral_Aperiodic",
+      "year": 2022,
+      "doi": "10.1016/j.dcn.2022.101076",
+      "venue": "Developmental Cognitive Neuroscience",
+      "title": "Periodic and aperiodic neural activity displays age-dependent changes across early-to-middle childhood",
+      "global_cited_by": 250,
+      "in_degree_internal": 7,
+      "out_degree_internal": 5
+    },
+    {
+      "id": "W2980725994",
+      "label": "NEW_2019_25994",
+      "role": "discovered_candidate",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2019,
+      "doi": "10.1152/jn.00388.2019",
+      "venue": "Journal of Neurophysiology",
+      "title": "EEG power spectral slope differs by ADHD status and stimulant medication exposure in early childhood",
+      "global_cited_by": 244,
+      "in_degree_internal": 8,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W4391924280",
+      "label": "NEW_2024_24280",
+      "role": "discovered_candidate",
+      "stream": "Spectral_Aperiodic",
+      "year": 2024,
+      "doi": "10.1038/s41467-024-45922-8",
+      "venue": "Nature Communications",
+      "title": "A neurophysiological basis for aperiodic EEG and the background spectral trend",
+      "global_cited_by": 239,
+      "in_degree_internal": 6,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W4295735907",
+      "label": "NEW_2022_35907",
+      "role": "discovered_candidate",
+      "stream": "Spectral_Aperiodic",
+      "year": 2022,
+      "doi": "10.1016/j.neurobiolaging.2022.09.003",
+      "venue": "Neurobiology of Aging",
+      "title": "Do age-related differences in aperiodic neural activity explain differences in resting EEG alpha?",
+      "global_cited_by": 184,
+      "in_degree_internal": 8,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W4400412010",
+      "label": "NEW_2024_12010",
+      "role": "discovered_candidate",
+      "stream": "Spectral_Aperiodic",
+      "year": 2024,
+      "doi": "10.1093/braincomms/fcae231",
+      "venue": "Brain Communications",
+      "title": "Excitation/Inhibition balance relates to cognitive function and gene expression in temporal lobe epilepsy: a high density EEG assessment with aperiodic exponent",
+      "global_cited_by": 58,
+      "in_degree_internal": 1,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W4386514345",
+      "label": "NEW_2023_14345",
+      "role": "discovered_candidate",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2023,
+      "doi": "10.1016/j.imu.2023.101352",
+      "venue": "Informatics in Medicine Unlocked",
+      "title": "Generalizable electroencephalographic classification of Parkinson's disease using deep learning",
+      "global_cited_by": 53,
+      "in_degree_internal": 1,
+      "out_degree_internal": 2
+    },
+    {
+      "id": "W2944647105",
+      "label": "NEW_2019_47105",
+      "role": "discovered_candidate",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2019,
+      "doi": "10.1152/jn.00141.2019",
+      "venue": "Journal of Neurophysiology",
+      "title": "Effect of levodopa on electroencephalographic biomarkers of the parkinsonian state",
+      "global_cited_by": 52,
+      "in_degree_internal": 2,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W4389775836",
+      "label": "NEW_2023_75836",
+      "role": "discovered_candidate",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2023,
+      "doi": "10.1093/cercor/bhad482",
+      "venue": "Cerebral Cortex",
+      "title": "Test-retest reliability of spectral parameterization by 1/ f characterization using SpecParam",
+      "global_cited_by": 41,
+      "in_degree_internal": 4,
+      "out_degree_internal": 3
+    },
+    {
+      "id": "W4399553362",
+      "label": "NEW_2024_53362",
+      "role": "discovered_candidate",
+      "stream": "Spectral_Aperiodic",
+      "year": 2024,
+      "doi": "10.1093/cercor/bhae236",
+      "venue": "Cerebral Cortex",
+      "title": "Aperiodic and periodic components of oscillatory brain activity in relation to cognition and symptoms in pediatric ADHD",
+      "global_cited_by": 31,
+      "in_degree_internal": 1,
+      "out_degree_internal": 4
+    },
+    {
+      "id": "W4402735052",
+      "label": "NEW_2024_35052",
+      "role": "discovered_candidate",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2024,
+      "doi": "10.1016/j.clinph.2024.09.019",
+      "venue": "Clinical Neurophysiology",
+      "title": "ComBat models for harmonization of resting-state EEG features in multisite studies",
+      "global_cited_by": 26,
+      "in_degree_internal": 0,
+      "out_degree_internal": 7
+    },
+    {
+      "id": "W7117550295",
+      "label": "NEW_2025_50295",
+      "role": "discovered_candidate",
+      "stream": "Spectral_Aperiodic",
+      "year": 2025,
+      "doi": "10.1109/tnsre.2025.3649641",
+      "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+      "title": "Aperiodic Exponent of Brain Field Potentials Is Dependent on the Frequency Range It Is Estimated",
+      "global_cited_by": 14,
+      "in_degree_internal": 0,
+      "out_degree_internal": 4
+    },
+    {
+      "id": "W4409203025",
+      "label": "NEW_2025_03025",
+      "role": "discovered_candidate",
+      "stream": "Spectral_Aperiodic",
+      "year": 2025,
+      "doi": "10.1016/j.neurobiolaging.2025.03.013",
+      "venue": "Neurobiology of Aging",
+      "title": "Lower aperiodic EEG activity is associated with reduced verbal fluency performance across adulthood",
+      "global_cited_by": 13,
+      "in_degree_internal": 2,
+      "out_degree_internal": 6
+    },
+    {
+      "id": "W7128157481",
+      "label": "NEW_2026_57481",
+      "role": "discovered_candidate",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2026,
+      "doi": "10.3390/jcm15031306",
+      "venue": "Journal of Clinical Medicine",
+      "title": "Mapping Executive Function Performance Based on Resting-State EEG in Healthy Individuals: A Systematic and Mechanistic Review",
+      "global_cited_by": 7,
+      "in_degree_internal": 0,
+      "out_degree_internal": 5
+    },
+    {
+      "id": "W7163063538",
+      "label": "NEW_2026_63538",
+      "role": "discovered_candidate",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2026,
+      "doi": "10.1109/cai68641.2026.11536517",
+      "venue": "IEEE Conference on Artificial Intelligence (CAI)",
+      "title": "Channel-Selected Stratified Nested Cross-Validation for Clinically Relevant EEG-Based Parkinson\u2019s Disease Detection",
+      "global_cited_by": 7,
+      "in_degree_internal": 0,
+      "out_degree_internal": 0
+    },
+    {
+      "id": "W7127121743",
+      "label": "NEW_2026_21743",
+      "role": "discovered_candidate",
+      "stream": "Spectral_Aperiodic",
+      "year": 2026,
+      "doi": "10.64898/2026.01.29.702285",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "title": "Non-Neural Sources Systematically Impact Aperiodic EEG Activity",
+      "global_cited_by": 5,
+      "in_degree_internal": 0,
+      "out_degree_internal": 9
+    },
+    {
+      "id": "W7196935297",
+      "label": "NEW_2026_35297",
+      "role": "discovered_candidate",
+      "stream": "Riemannian_Geometry_Transport",
+      "year": 2026,
+      "doi": "10.1145/3770855.3818867",
+      "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "title": "Towards Robust EEG Decoding Based on Riemannian Self-Attention",
+      "global_cited_by": 5,
+      "in_degree_internal": 0,
+      "out_degree_internal": 4
+    },
+    {
+      "id": "W7131211559",
+      "label": "NEW_2026_11559",
+      "role": "discovered_candidate",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2026,
+      "doi": "10.1162/imag.a.1172",
+      "venue": "Imaging Neuroscience",
+      "title": "Neurophysiological screening of individual variability for robust decoding in c-VEP-based BCI",
+      "global_cited_by": 4,
+      "in_degree_internal": 0,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W4416243476",
+      "label": "NEW_2025_43476",
+      "role": "discovered_candidate",
+      "stream": "Riemannian_Geometry_Transport",
+      "year": 2025,
+      "doi": "10.48550/arxiv.2508.08216",
+      "venue": "Enlighten: Publications (University of Glasgow)",
+      "title": "Cross-Subject and Cross-Montage EEG Transfer Learning via Individual Tangent Space Alignment and Spatial-Riemannian Feature Fusion",
+      "global_cited_by": 3,
+      "in_degree_internal": 0,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W7223200181",
+      "label": "NEW_2026_00181",
+      "role": "discovered_candidate",
+      "stream": "Spectral_Aperiodic",
+      "year": 2026,
+      "doi": "10.1523/jneurosci.1306-26.2026",
+      "venue": "Journal of Neuroscience",
+      "title": "Aperiodic EEG Activity Is a Domain-Specific Marker of Attentional Aging in Neurotypical Adults",
+      "global_cited_by": 2,
+      "in_degree_internal": 0,
+      "out_degree_internal": 6
+    },
+    {
+      "id": "W4412119727",
+      "label": "NEW_2024_19727",
+      "role": "discovered_candidate",
+      "stream": "Riemannian_Geometry_Transport",
+      "year": 2024,
+      "doi": "10.1145/3719384.3719386",
+      "venue": "Artificial Intelligence and Cloud Computing Conference (AICCC)",
+      "title": "Towards Classification of Covariance Matrices via Bures-Wasserstein-Based Machine Learning",
+      "global_cited_by": 2,
+      "in_degree_internal": 0,
+      "out_degree_internal": 1
+    },
+    {
+      "id": "W7214056392",
+      "label": "NEW_2026_56392",
+      "role": "discovered_candidate",
+      "stream": "PD_EEG_Clinical_DL_Benchmarks",
+      "year": 2026,
+      "doi": "10.1007/978-981-92-8146-6_9",
+      "venue": "Communications in Computer and Information Science",
+      "title": "Leakage-Safe Empirical Benchmarking of EEG-Based Machine Learning Pipelines for Dementia Classification",
+      "global_cited_by": 2,
+      "in_degree_internal": 0,
+      "out_degree_internal": 3
+    },
+    {
+      "id": "W7125586826",
+      "label": "NEW_2026_86826",
+      "role": "discovered_candidate",
+      "stream": "Spectral_Aperiodic",
+      "year": 2026,
+      "doi": "10.64898/2026.01.20.26343832",
+      "venue": "medRxiv",
+      "title": "Increased aperiodic offset and heightened alpha power characterize resting-state EEG activity in Parkinson\u2019s disease",
+      "global_cited_by": 1,
+      "in_degree_internal": 0,
+      "out_degree_internal": 7
+    }
+  ],
+  "edges": [
+    {
+      "source": "W7125373859",
+      "source_label": "T3_01",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W7214752306",
+      "source_label": "T3_06",
+      "target": "W2559463885",
+      "target_label": "REF_LAWHERN2018"
+    },
+    {
+      "source": "W7214752306",
+      "source_label": "T3_06",
+      "target": "W2741907166",
+      "target_label": "REF_SCHIRRMEISTER2017"
+    },
+    {
+      "source": "W7214752306",
+      "source_label": "T3_06",
+      "target": "W4386514345",
+      "target_label": "NEW_2023_14345"
+    },
+    {
+      "source": "W7214752306",
+      "source_label": "T3_06",
+      "target": "W4396619951",
+      "target_label": "NEW_2024_19951"
+    },
+    {
+      "source": "W7212066972",
+      "source_label": "T3_10",
+      "target": "W4390539277",
+      "target_label": "T3_30"
+    },
+    {
+      "source": "W7225320890",
+      "source_label": "T3_13",
+      "target": "W2944647105",
+      "target_label": "NEW_2019_47105"
+    },
+    {
+      "source": "W7225320890",
+      "source_label": "T3_13",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W7225320890",
+      "source_label": "T3_13",
+      "target": "W4390539277",
+      "target_label": "T3_30"
+    },
+    {
+      "source": "W7225320890",
+      "source_label": "T3_13",
+      "target": "W4391924280",
+      "target_label": "NEW_2024_24280"
+    },
+    {
+      "source": "W7150933815",
+      "source_label": "T3_14",
+      "target": "W4226379893",
+      "target_label": "T3_41"
+    },
+    {
+      "source": "W4408100076",
+      "source_label": "T3_17",
+      "target": "W2559463885",
+      "target_label": "REF_LAWHERN2018"
+    },
+    {
+      "source": "W4408100076",
+      "source_label": "T3_17",
+      "target": "W2741907166",
+      "target_label": "REF_SCHIRRMEISTER2017"
+    },
+    {
+      "source": "W4408100076",
+      "source_label": "T3_17",
+      "target": "W2914237854",
+      "target_label": "REF_ICLABEL2019"
+    },
+    {
+      "source": "W4415667389",
+      "source_label": "T3_19",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W4415667389",
+      "source_label": "T3_19",
+      "target": "W4225828198",
+      "target_label": "T3_37"
+    },
+    {
+      "source": "W4409376766",
+      "source_label": "T3_20",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W4409376766",
+      "source_label": "T3_20",
+      "target": "W4225406304",
+      "target_label": "NEW_2022_06304"
+    },
+    {
+      "source": "W4409376766",
+      "source_label": "T3_20",
+      "target": "W4295735907",
+      "target_label": "NEW_2022_35907"
+    },
+    {
+      "source": "W4417322582",
+      "source_label": "T3_23",
+      "target": "W2559463885",
+      "target_label": "REF_LAWHERN2018"
+    },
+    {
+      "source": "W4417322582",
+      "source_label": "T3_23",
+      "target": "W2741907166",
+      "target_label": "REF_SCHIRRMEISTER2017"
+    },
+    {
+      "source": "W4417322582",
+      "source_label": "T3_23",
+      "target": "W4378528024",
+      "target_label": "T3_34"
+    },
+    {
+      "source": "W4408162324",
+      "source_label": "T3_24",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W4401322011",
+      "source_label": "T3_31",
+      "target": "W2599251041",
+      "target_label": "REF_JAS2017"
+    },
+    {
+      "source": "W4401322011",
+      "source_label": "T3_31",
+      "target": "W2741907166",
+      "target_label": "REF_SCHIRRMEISTER2017"
+    },
+    {
+      "source": "W4401322011",
+      "source_label": "T3_31",
+      "target": "W2914237854",
+      "target_label": "REF_ICLABEL2019"
+    },
+    {
+      "source": "W4401322011",
+      "source_label": "T3_31",
+      "target": "W3027507201",
+      "target_label": "T3_44"
+    },
+    {
+      "source": "W4225828198",
+      "source_label": "T3_37",
+      "target": "W2980725994",
+      "target_label": "NEW_2019_25994"
+    },
+    {
+      "source": "W4225828198",
+      "source_label": "T3_37",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W4225828198",
+      "source_label": "T3_37",
+      "target": "W3171402261",
+      "target_label": "NEW_2021_02261"
+    },
+    {
+      "source": "W4310612975",
+      "source_label": "T3_40",
+      "target": "W2771202495",
+      "target_label": "REF_BHATIA2019"
+    },
+    {
+      "source": "W4310612975",
+      "source_label": "T3_40",
+      "target": "W2906104384",
+      "target_label": "NEW_2018_04384"
+    },
+    {
+      "source": "W4226379893",
+      "source_label": "T3_41",
+      "target": "W2944647105",
+      "target_label": "NEW_2019_47105"
+    },
+    {
+      "source": "W4226379893",
+      "source_label": "T3_41",
+      "target": "W2980725994",
+      "target_label": "NEW_2019_25994"
+    },
+    {
+      "source": "W4226379893",
+      "source_label": "T3_41",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W3110151578",
+      "source_label": "T3_43",
+      "target": "W2599251041",
+      "target_label": "REF_JAS2017"
+    },
+    {
+      "source": "W3110151578",
+      "source_label": "T3_43",
+      "target": "W2980725994",
+      "target_label": "NEW_2019_25994"
+    },
+    {
+      "source": "W3027507201",
+      "source_label": "T3_44",
+      "target": "W2599251041",
+      "target_label": "REF_JAS2017"
+    },
+    {
+      "source": "W3027507201",
+      "source_label": "T3_44",
+      "target": "W2906104384",
+      "target_label": "NEW_2018_04384"
+    },
+    {
+      "source": "W2099610690",
+      "source_label": "REF_NOLTE2008",
+      "target": "W2077491345",
+      "target_label": "REF_NOLTE2004"
+    },
+    {
+      "source": "W2943913950",
+      "source_label": "REF_BARBER2021",
+      "target": "W1553101044",
+      "target_label": "REF_VOVK2005"
+    },
+    {
+      "source": "W2559463885",
+      "source_label": "REF_LAWHERN2018",
+      "target": "W2741907166",
+      "target_label": "REF_SCHIRRMEISTER2017"
+    },
+    {
+      "source": "W2741907166",
+      "source_label": "REF_SCHIRRMEISTER2017",
+      "target": "W2559463885",
+      "target_label": "REF_LAWHERN2018"
+    },
+    {
+      "source": "W2980175514",
+      "source_label": "REF_CHAIBUBNETO2019",
+      "target": "W2952657556",
+      "target_label": "REF_CHAIBUBNETO2019KDD"
+    },
+    {
+      "source": "W3148095804",
+      "source_label": "REF_MANE2021",
+      "target": "W2559463885",
+      "target_label": "REF_LAWHERN2018"
+    },
+    {
+      "source": "W3148095804",
+      "source_label": "REF_MANE2021",
+      "target": "W2741907166",
+      "target_label": "REF_SCHIRRMEISTER2017"
+    },
+    {
+      "source": "W7225331718",
+      "source_label": "JNE_KUMAR2026",
+      "target": "W1553101044",
+      "target_label": "REF_VOVK2005"
+    },
+    {
+      "source": "W7225331718",
+      "source_label": "JNE_KUMAR2026",
+      "target": "W2559463885",
+      "target_label": "REF_LAWHERN2018"
+    },
+    {
+      "source": "W7225331718",
+      "source_label": "JNE_KUMAR2026",
+      "target": "W2741907166",
+      "target_label": "REF_SCHIRRMEISTER2017"
+    },
+    {
+      "source": "W7234272633",
+      "source_label": "JNE_NILSSON2026",
+      "target": "W2906104384",
+      "target_label": "NEW_2018_04384"
+    },
+    {
+      "source": "W7234272633",
+      "source_label": "JNE_NILSSON2026",
+      "target": "W4310612975",
+      "target_label": "T3_40"
+    },
+    {
+      "source": "W4411476838",
+      "source_label": "JNE_DENOYER2025",
+      "target": "W4390539277",
+      "target_label": "T3_30"
+    },
+    {
+      "source": "W4407265549",
+      "source_label": "JNE_BAKAS2025",
+      "target": "W2559463885",
+      "target_label": "REF_LAWHERN2018"
+    },
+    {
+      "source": "W4401010041",
+      "source_label": "JNE_KREMER2024",
+      "target": "W2559463885",
+      "target_label": "REF_LAWHERN2018"
+    },
+    {
+      "source": "W4401010041",
+      "source_label": "JNE_KREMER2024",
+      "target": "W2906104384",
+      "target_label": "NEW_2018_04384"
+    },
+    {
+      "source": "W4401010041",
+      "source_label": "JNE_KREMER2024",
+      "target": "W2914237854",
+      "target_label": "REF_ICLABEL2019"
+    },
+    {
+      "source": "W4388934203",
+      "source_label": "JNE_KE2023",
+      "target": "W2327037637",
+      "target_label": "REF_KOONLI2016"
+    },
+    {
+      "source": "W4388934203",
+      "source_label": "JNE_KE2023",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W4388934203",
+      "source_label": "JNE_KE2023",
+      "target": "W4225828198",
+      "target_label": "T3_37"
+    },
+    {
+      "source": "W4386630563",
+      "source_label": "JNE_AVERNA2023",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W4386630563",
+      "source_label": "JNE_AVERNA2023",
+      "target": "W4225828198",
+      "target_label": "T3_37"
+    },
+    {
+      "source": "W4319303360",
+      "source_label": "JNE_SIBILANO2023",
+      "target": "W2559463885",
+      "target_label": "REF_LAWHERN2018"
+    },
+    {
+      "source": "W4319303360",
+      "source_label": "JNE_SIBILANO2023",
+      "target": "W2741907166",
+      "target_label": "REF_SCHIRRMEISTER2017"
+    },
+    {
+      "source": "W4319303360",
+      "source_label": "JNE_SIBILANO2023",
+      "target": "W2914237854",
+      "target_label": "REF_ICLABEL2019"
+    },
+    {
+      "source": "W4396619951",
+      "source_label": "NEW_2024_19951",
+      "target": "W2980175514",
+      "target_label": "REF_CHAIBUBNETO2019"
+    },
+    {
+      "source": "W3171402261",
+      "source_label": "NEW_2021_02261",
+      "target": "W2980725994",
+      "target_label": "NEW_2019_25994"
+    },
+    {
+      "source": "W3171402261",
+      "source_label": "NEW_2021_02261",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W4225406304",
+      "source_label": "NEW_2022_06304",
+      "target": "W2914237854",
+      "target_label": "REF_ICLABEL2019"
+    },
+    {
+      "source": "W4225406304",
+      "source_label": "NEW_2022_06304",
+      "target": "W2980725994",
+      "target_label": "NEW_2019_25994"
+    },
+    {
+      "source": "W4225406304",
+      "source_label": "NEW_2022_06304",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W4225406304",
+      "source_label": "NEW_2022_06304",
+      "target": "W3171402261",
+      "target_label": "NEW_2021_02261"
+    },
+    {
+      "source": "W4225406304",
+      "source_label": "NEW_2022_06304",
+      "target": "W4295735907",
+      "target_label": "NEW_2022_35907"
+    },
+    {
+      "source": "W2980725994",
+      "source_label": "NEW_2019_25994",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W4391924280",
+      "source_label": "NEW_2024_24280",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W4295735907",
+      "source_label": "NEW_2022_35907",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W4400412010",
+      "source_label": "NEW_2024_12010",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W4386514345",
+      "source_label": "NEW_2023_14345",
+      "target": "W2559463885",
+      "target_label": "REF_LAWHERN2018"
+    },
+    {
+      "source": "W4386514345",
+      "source_label": "NEW_2023_14345",
+      "target": "W2741907166",
+      "target_label": "REF_SCHIRRMEISTER2017"
+    },
+    {
+      "source": "W4389775836",
+      "source_label": "NEW_2023_75836",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W4389775836",
+      "source_label": "NEW_2023_75836",
+      "target": "W4225406304",
+      "target_label": "NEW_2022_06304"
+    },
+    {
+      "source": "W4389775836",
+      "source_label": "NEW_2023_75836",
+      "target": "W4295735907",
+      "target_label": "NEW_2022_35907"
+    },
+    {
+      "source": "W4399553362",
+      "source_label": "NEW_2024_53362",
+      "target": "W2980725994",
+      "target_label": "NEW_2019_25994"
+    },
+    {
+      "source": "W4399553362",
+      "source_label": "NEW_2024_53362",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W4399553362",
+      "source_label": "NEW_2024_53362",
+      "target": "W4225406304",
+      "target_label": "NEW_2022_06304"
+    },
+    {
+      "source": "W4399553362",
+      "source_label": "NEW_2024_53362",
+      "target": "W4389775836",
+      "target_label": "NEW_2023_75836"
+    },
+    {
+      "source": "W4402735052",
+      "source_label": "NEW_2024_35052",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W4402735052",
+      "source_label": "NEW_2024_35052",
+      "target": "W4225406304",
+      "target_label": "NEW_2022_06304"
+    },
+    {
+      "source": "W4402735052",
+      "source_label": "NEW_2024_35052",
+      "target": "W4225828198",
+      "target_label": "T3_37"
+    },
+    {
+      "source": "W4402735052",
+      "source_label": "NEW_2024_35052",
+      "target": "W4295735907",
+      "target_label": "NEW_2022_35907"
+    },
+    {
+      "source": "W4402735052",
+      "source_label": "NEW_2024_35052",
+      "target": "W4389775836",
+      "target_label": "NEW_2023_75836"
+    },
+    {
+      "source": "W4402735052",
+      "source_label": "NEW_2024_35052",
+      "target": "W4391924280",
+      "target_label": "NEW_2024_24280"
+    },
+    {
+      "source": "W4402735052",
+      "source_label": "NEW_2024_35052",
+      "target": "W4401322011",
+      "target_label": "T3_31"
+    },
+    {
+      "source": "W7117550295",
+      "source_label": "NEW_2025_50295",
+      "target": "W2980725994",
+      "target_label": "NEW_2019_25994"
+    },
+    {
+      "source": "W7117550295",
+      "source_label": "NEW_2025_50295",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W7117550295",
+      "source_label": "NEW_2025_50295",
+      "target": "W4225828198",
+      "target_label": "T3_37"
+    },
+    {
+      "source": "W7117550295",
+      "source_label": "NEW_2025_50295",
+      "target": "W4400412010",
+      "target_label": "NEW_2024_12010"
+    },
+    {
+      "source": "W4409203025",
+      "source_label": "NEW_2025_03025",
+      "target": "W2914237854",
+      "target_label": "REF_ICLABEL2019"
+    },
+    {
+      "source": "W4409203025",
+      "source_label": "NEW_2025_03025",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W4409203025",
+      "source_label": "NEW_2025_03025",
+      "target": "W4225406304",
+      "target_label": "NEW_2022_06304"
+    },
+    {
+      "source": "W4409203025",
+      "source_label": "NEW_2025_03025",
+      "target": "W4295735907",
+      "target_label": "NEW_2022_35907"
+    },
+    {
+      "source": "W4409203025",
+      "source_label": "NEW_2025_03025",
+      "target": "W4389775836",
+      "target_label": "NEW_2023_75836"
+    },
+    {
+      "source": "W4409203025",
+      "source_label": "NEW_2025_03025",
+      "target": "W4391924280",
+      "target_label": "NEW_2024_24280"
+    },
+    {
+      "source": "W7128157481",
+      "source_label": "NEW_2026_57481",
+      "target": "W2077491345",
+      "target_label": "REF_NOLTE2004"
+    },
+    {
+      "source": "W7128157481",
+      "source_label": "NEW_2026_57481",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W7128157481",
+      "source_label": "NEW_2026_57481",
+      "target": "W4225406304",
+      "target_label": "NEW_2022_06304"
+    },
+    {
+      "source": "W7128157481",
+      "source_label": "NEW_2026_57481",
+      "target": "W4409203025",
+      "target_label": "NEW_2025_03025"
+    },
+    {
+      "source": "W7128157481",
+      "source_label": "NEW_2026_57481",
+      "target": "W4409376766",
+      "target_label": "T3_20"
+    },
+    {
+      "source": "W7127121743",
+      "source_label": "NEW_2026_21743",
+      "target": "W2914237854",
+      "target_label": "REF_ICLABEL2019"
+    },
+    {
+      "source": "W7127121743",
+      "source_label": "NEW_2026_21743",
+      "target": "W2980725994",
+      "target_label": "NEW_2019_25994"
+    },
+    {
+      "source": "W7127121743",
+      "source_label": "NEW_2026_21743",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W7127121743",
+      "source_label": "NEW_2026_21743",
+      "target": "W3171402261",
+      "target_label": "NEW_2021_02261"
+    },
+    {
+      "source": "W7127121743",
+      "source_label": "NEW_2026_21743",
+      "target": "W4225406304",
+      "target_label": "NEW_2022_06304"
+    },
+    {
+      "source": "W7127121743",
+      "source_label": "NEW_2026_21743",
+      "target": "W4225828198",
+      "target_label": "T3_37"
+    },
+    {
+      "source": "W7127121743",
+      "source_label": "NEW_2026_21743",
+      "target": "W4295735907",
+      "target_label": "NEW_2022_35907"
+    },
+    {
+      "source": "W7127121743",
+      "source_label": "NEW_2026_21743",
+      "target": "W4391924280",
+      "target_label": "NEW_2024_24280"
+    },
+    {
+      "source": "W7127121743",
+      "source_label": "NEW_2026_21743",
+      "target": "W4399553362",
+      "target_label": "NEW_2024_53362"
+    },
+    {
+      "source": "W7196935297",
+      "source_label": "NEW_2026_35297",
+      "target": "W2559463885",
+      "target_label": "REF_LAWHERN2018"
+    },
+    {
+      "source": "W7196935297",
+      "source_label": "NEW_2026_35297",
+      "target": "W2741907166",
+      "target_label": "REF_SCHIRRMEISTER2017"
+    },
+    {
+      "source": "W7196935297",
+      "source_label": "NEW_2026_35297",
+      "target": "W2771202495",
+      "target_label": "REF_BHATIA2019"
+    },
+    {
+      "source": "W7196935297",
+      "source_label": "NEW_2026_35297",
+      "target": "W3148095804",
+      "target_label": "REF_MANE2021"
+    },
+    {
+      "source": "W7131211559",
+      "source_label": "NEW_2026_11559",
+      "target": "W4407265549",
+      "target_label": "JNE_BAKAS2025"
+    },
+    {
+      "source": "W4416243476",
+      "source_label": "NEW_2025_43476",
+      "target": "W2906104384",
+      "target_label": "NEW_2018_04384"
+    },
+    {
+      "source": "W7223200181",
+      "source_label": "NEW_2026_00181",
+      "target": "W2599251041",
+      "target_label": "REF_JAS2017"
+    },
+    {
+      "source": "W7223200181",
+      "source_label": "NEW_2026_00181",
+      "target": "W2914237854",
+      "target_label": "REF_ICLABEL2019"
+    },
+    {
+      "source": "W7223200181",
+      "source_label": "NEW_2026_00181",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W7223200181",
+      "source_label": "NEW_2026_00181",
+      "target": "W4295735907",
+      "target_label": "NEW_2022_35907"
+    },
+    {
+      "source": "W7223200181",
+      "source_label": "NEW_2026_00181",
+      "target": "W4391924280",
+      "target_label": "NEW_2024_24280"
+    },
+    {
+      "source": "W7223200181",
+      "source_label": "NEW_2026_00181",
+      "target": "W4409203025",
+      "target_label": "NEW_2025_03025"
+    },
+    {
+      "source": "W4412119727",
+      "source_label": "NEW_2024_19727",
+      "target": "W2771202495",
+      "target_label": "REF_BHATIA2019"
+    },
+    {
+      "source": "W7214056392",
+      "source_label": "NEW_2026_56392",
+      "target": "W2914237854",
+      "target_label": "REF_ICLABEL2019"
+    },
+    {
+      "source": "W7214056392",
+      "source_label": "NEW_2026_56392",
+      "target": "W4378528024",
+      "target_label": "T3_34"
+    },
+    {
+      "source": "W7214056392",
+      "source_label": "NEW_2026_56392",
+      "target": "W4417322582",
+      "target_label": "T3_23"
+    },
+    {
+      "source": "W7125586826",
+      "source_label": "NEW_2026_86826",
+      "target": "W3110151578",
+      "target_label": "T3_43"
+    },
+    {
+      "source": "W7125586826",
+      "source_label": "NEW_2026_86826",
+      "target": "W4295735907",
+      "target_label": "NEW_2022_35907"
+    },
+    {
+      "source": "W7125586826",
+      "source_label": "NEW_2026_86826",
+      "target": "W4389775836",
+      "target_label": "NEW_2023_75836"
+    },
+    {
+      "source": "W7125586826",
+      "source_label": "NEW_2026_86826",
+      "target": "W4391924280",
+      "target_label": "NEW_2024_24280"
+    },
+    {
+      "source": "W7125586826",
+      "source_label": "NEW_2026_86826",
+      "target": "W4409376766",
+      "target_label": "T3_20"
+    },
+    {
+      "source": "W7125586826",
+      "source_label": "NEW_2026_86826",
+      "target": "W4415667389",
+      "target_label": "T3_19"
+    },
+    {
+      "source": "W7125586826",
+      "source_label": "NEW_2026_86826",
+      "target": "W7125373859",
+      "target_label": "T3_01"
+    }
+  ],
+  "exploratory_caveat": "Per Section 29, sparse cross-stream links or isolated nodes are exploratory evidence of community structure and incomplete graph indexing; they must NOT be interpreted automatically as proof of a research gap."
+}

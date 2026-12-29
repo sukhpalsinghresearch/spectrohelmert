@@ -1,0 +1,87 @@
+{
+  "n_sessions": 9,
+  "n_unique_subjects": 6,
+  "n_eo_epochs_distribution": {
+    "14": 74,
+    "28": 1
+  },
+  "session_level_hjorth": {
+    "mean_c": 0.039247925988209274,
+    "mean_i": 0.020074486003899033,
+    "t_stat": 1.3403975427829937,
+    "df": 8,
+    "p_t": 0.21693336610967182,
+    "wilc_stat": 12.0,
+    "p_wilc": 0.25
+  },
+  "unique_subject_hjorth": {
+    "mean_c": 0.04076075477842406,
+    "mean_i": 0.016397796258792202,
+    "median_c": 0.03973598151633078,
+    "median_i": 0.012187332025155243,
+    "t_stat": 2.23271779066356,
+    "df": 5,
+    "p_t": 0.07590547235325147,
+    "wilc_stat": 1.0,
+    "p_wilc": 0.0625
+  },
+  "unique_subject_car": {
+    "mean_c": 0.032537132813729164,
+    "mean_i": 0.027040259331838134,
+    "t_stat": 0.4227313405584298,
+    "df": 5,
+    "p_t": 0.6900554742507556,
+    "wilc_stat": 6.0,
+    "p_wilc": 0.4375
+  },
+  "per_subject_rows": [
+    {
+      "bids_sub": "sub-010",
+      "hjorth_contra_wf_excess": 0.030615677725199256,
+      "hjorth_ipsi_wf_excess": -0.008258067124128923,
+      "contra_m1_wf_excess": 0.019305280544342135,
+      "ipsi_m1_wf_excess": -0.003678757700984162,
+      "accel_snr_4_8_db": 16.801227361077576
+    },
+    {
+      "bids_sub": "sub-012",
+      "hjorth_contra_wf_excess": 0.048856285307462305,
+      "hjorth_ipsi_wf_excess": 0.038746936851803374,
+      "contra_m1_wf_excess": 0.039218162169202764,
+      "ipsi_m1_wf_excess": 0.02633546701803987,
+      "accel_snr_4_8_db": 17.40949135770008
+    },
+    {
+      "bids_sub": "sub-013",
+      "hjorth_contra_wf_excess": 0.004384690367073778,
+      "hjorth_ipsi_wf_excess": 0.011564621005143636,
+      "contra_m1_wf_excess": 0.012675627826787366,
+      "ipsi_m1_wf_excess": 0.008025807841509977,
+      "accel_snr_4_8_db": 20.189689023402224
+    },
+    {
+      "bids_sub": "sub-018",
+      "hjorth_contra_wf_excess": 0.08194319967696778,
+      "hjorth_ipsi_wf_excess": 0.01281004304516685,
+      "contra_m1_wf_excess": 0.05464699575315515,
+      "ipsi_m1_wf_excess": 0.016685871245880807,
+      "accel_snr_4_8_db": 17.76358682435584
+    },
+    {
+      "bids_sub": "sub-021",
+      "hjorth_contra_wf_excess": 0.023338846045038185,
+      "hjorth_ipsi_wf_excess": 0.011551205149377214,
+      "contra_m1_wf_excess": 0.005116744228384903,
+      "ipsi_m1_wf_excess": -0.004243868228508005,
+      "accel_snr_4_8_db": 17.92524936725612
+    },
+    {
+      "bids_sub": "sub-022",
+      "hjorth_contra_wf_excess": 0.05542582954880305,
+      "hjorth_ipsi_wf_excess": 0.03197203862539107,
+      "contra_m1_wf_excess": 0.06425998636050263,
+      "ipsi_m1_wf_excess": 0.11911703581509031,
+      "accel_snr_4_8_db": 20.862305446358448
+    }
+  ]
+}

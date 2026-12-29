@@ -1,0 +1,38 @@
+{
+  "white": {
+    "n_trials": 40,
+    "rate_p_lt_005": 0.05,
+    "hits": 2,
+    "mean_excess": -0.002206229973051252
+  },
+  "ar1_pink": {
+    "n_trials": 40,
+    "rate_p_lt_005": 0.05,
+    "hits": 2,
+    "mean_excess": -0.0020134077785789253
+  },
+  "narrowband_4_8_indep": {
+    "n_trials": 40,
+    "rate_p_lt_005": 0.05,
+    "hits": 2,
+    "mean_excess": 0.0011237739216683382
+  },
+  "slow_envelope_indep": {
+    "n_trials": 40,
+    "rate_p_lt_005": 0.025,
+    "hits": 1,
+    "mean_excess": -0.000763625952800442
+  },
+  "drift_indep": {
+    "n_trials": 40,
+    "rate_p_lt_005": 0.375,
+    "hits": 15,
+    "mean_excess": 0.02277958141338618
+  },
+  "coupled_power": {
+    "n_trials": 40,
+    "rate_p_lt_005": 1.0,
+    "hits": 40,
+    "mean_excess": 0.22409682367515335
+  }
+}

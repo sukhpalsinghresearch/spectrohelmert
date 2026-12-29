@@ -1,0 +1,559 @@
+{
+  "generated_utc": "2026-12-29T17:18:26.939211+00:00",
+  "search_date": "2026-12-29",
+  "stopping_criterion": "One-pass broad-to-narrow discovery across 5 accessible scholarly APIs (21 queries) + 1-hop backward/forward OpenAlex citation snowballing on 9 seed works (stopping after 1-hop saturation cap of 20 fwd / 25 bwd per seed; documented as coverage limitation).",
+  "queries": [
+    {
+      "query_id": "OA-01",
+      "database": "OpenAlex",
+      "date": "2026-12-29",
+      "category": "concept_pair:PD_EEG_aperiodic",
+      "query": "Parkinson resting EEG aperiodic FOOOF specparam",
+      "filters": "per-page=25, sort=relevance_score:desc",
+      "total_hits": 62,
+      "retrieved": 25,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "OA-02",
+      "database": "OpenAlex",
+      "date": "2026-12-29",
+      "category": "adversarial:helmert_ref_free_SPD",
+      "query": "Helmert OR reference-free EEG covariance Riemannian SPD",
+      "filters": "per-page=25, sort=relevance_score:desc",
+      "total_hits": 16687,
+      "retrieved": 25,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "OA-03",
+      "database": "OpenAlex",
+      "date": "2026-12-29",
+      "category": "adversarial:BW_EEG",
+      "query": "Bures-Wasserstein EEG covariance domain adaptation",
+      "filters": "per-page=25, sort=relevance_score:desc",
+      "total_hits": 56,
+      "retrieved": 25,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "OA-04",
+      "database": "OpenAlex",
+      "date": "2026-12-29",
+      "category": "concept_pair:PD_tremor_coherence",
+      "query": "Parkinson EEG accelerometer tremor coherence partialization",
+      "filters": "per-page=25, sort=relevance_score:desc",
+      "total_hits": 158,
+      "retrieved": 25,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "OA-05",
+      "database": "OpenAlex",
+      "date": "2026-12-29",
+      "category": "adversarial:conformal_neuro_EEG",
+      "query": "conformal prediction EEG Parkinson OR dementia OR Alzheimer",
+      "filters": "per-page=25, sort=relevance_score:desc",
+      "total_hits": 2147486,
+      "retrieved": 25,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "OA-06",
+      "database": "OpenAlex",
+      "date": "2026-12-29",
+      "category": "concept_pair:RPA_TSA_EEG",
+      "query": "Riemannian Procrustes alignment tangent space EEG cross-site transfer",
+      "filters": "per-page=25, sort=relevance_score:desc",
+      "total_hits": 25,
+      "retrieved": 25,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "OA-07",
+      "database": "OpenAlex",
+      "date": "2026-12-29",
+      "category": "concept_pair:EEG_leakage",
+      "query": "window leakage subject-independent clinical EEG machine learning",
+      "filters": "per-page=25, sort=relevance_score:desc",
+      "total_hits": 4383,
+      "retrieved": 25,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "OA-08",
+      "database": "OpenAlex",
+      "date": "2026-12-29",
+      "category": "counterevidence:preprocessing_degradation",
+      "query": "EEG preprocessing ICLabel autoreject deep learning benchmark degradation",
+      "filters": "per-page=25, sort=relevance_score:desc",
+      "total_hits": 6,
+      "retrieved": 6,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "PM-01",
+      "database": "PubMed",
+      "date": "2026-12-29",
+      "category": "concept_pair:PD_EEG_aperiodic",
+      "query": "(\"Parkinson disease\"[Title/Abstract] OR Parkinson[Title/Abstract]) AND EEG[Title/Abstract] AND (aperiodic[Title/Abstract] OR FOOOF[Title/Abstract] OR specparam[Title/Abstract])",
+      "filters": "retmax=20",
+      "total_hits": 18,
+      "retrieved": 18,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "PM-02",
+      "database": "PubMed",
+      "date": "2026-12-29",
+      "category": "concept_pair:EEG_tremor_coherence",
+      "query": "EEG[Title/Abstract] AND (tremor[Title/Abstract] AND accelerometer[Title/Abstract]) AND (coherence[Title/Abstract] OR \"partial coherence\"[Title/Abstract])",
+      "filters": "retmax=20",
+      "total_hits": 1,
+      "retrieved": 1,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "PM-03",
+      "database": "PubMed",
+      "date": "2026-12-29",
+      "category": "adversarial:riemannian_ref_free",
+      "query": "EEG[Title/Abstract] AND (\"Riemannian\"[Title/Abstract] OR \"Bures-Wasserstein\"[Title/Abstract] OR \"reference-free\"[Title/Abstract]) AND (Parkinson[Title/Abstract] OR \"domain adaptation\"[Title/Abstract])",
+      "filters": "retmax=20",
+      "total_hits": 21,
+      "retrieved": 20,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "PM-04",
+      "database": "PubMed",
+      "date": "2026-12-29",
+      "category": "adversarial:conformal_EEG",
+      "query": "\"conformal prediction\"[Title/Abstract] AND EEG[Title/Abstract]",
+      "filters": "retmax=20",
+      "total_hits": 3,
+      "retrieved": 3,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "EPMC-01",
+      "database": "EuropePMC",
+      "date": "2026-12-29",
+      "category": "concept_pair:PD_EEG_external_aperiodic",
+      "query": "\"Parkinson\" AND \"EEG\" AND (\"aperiodic\" OR \"FOOOF\") AND (\"cross-dataset\" OR \"external\")",
+      "filters": "pageSize=20",
+      "total_hits": 52,
+      "retrieved": 20,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "EPMC-02",
+      "database": "EuropePMC",
+      "date": "2026-12-29",
+      "category": "adversarial:helmert_REST_cov",
+      "query": "\"EEG\" AND (\"Helmert\" OR \"REST\") AND (\"covariance\" OR \"Riemannian\")",
+      "filters": "pageSize=20",
+      "total_hits": 5144,
+      "retrieved": 20,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "EPMC-03",
+      "database": "EuropePMC",
+      "date": "2026-12-29",
+      "category": "adversarial:BW_covariance_EEG",
+      "query": "\"Bures-Wasserstein\" AND (\"EEG\" OR \"BCI\" OR \"covariance\")",
+      "filters": "pageSize=20",
+      "total_hits": 13,
+      "retrieved": 13,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "CR-01",
+      "database": "Crossref",
+      "date": "2026-12-29",
+      "category": "adversarial:ref_free_SPD",
+      "query": "reference-free EEG Riemannian SPD covariance",
+      "filters": "rows=15",
+      "total_hits": 1396988,
+      "retrieved": 15,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "CR-02",
+      "database": "Crossref",
+      "date": "2026-12-29",
+      "category": "adversarial:BW_EEG_transfer",
+      "query": "Bures Wasserstein Riemannian EEG transfer learning",
+      "filters": "rows=15",
+      "total_hits": null,
+      "retrieved": 0,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "ERROR"
+    },
+    {
+      "query_id": "CR-03",
+      "database": "Crossref",
+      "date": "2026-12-29",
+      "category": "concept_pair:PD_EEG_levodopa",
+      "query": "Parkinson resting EEG levodopa ON OFF biomarker",
+      "filters": "rows=15",
+      "total_hits": null,
+      "retrieved": 0,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "ERROR"
+    },
+    {
+      "query_id": "AX-01",
+      "database": "arXiv",
+      "date": "2026-12-29",
+      "category": "preprint:BW_EEG",
+      "query": "all:\"Bures-Wasserstein\" AND (all:EEG OR all:covariance)",
+      "filters": "max_results=15 (PREPRINT REPOSITORY)",
+      "total_hits": 43,
+      "retrieved": 15,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "AX-02",
+      "database": "arXiv",
+      "date": "2026-12-29",
+      "category": "preprint:conformal_EEG",
+      "query": "all:\"conformal prediction\" AND all:EEG",
+      "filters": "max_results=15 (PREPRINT REPOSITORY)",
+      "total_hits": 1,
+      "retrieved": 1,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "AX-03",
+      "database": "arXiv",
+      "date": "2026-12-29",
+      "category": "preprint:helmert_EEG",
+      "query": "all:\"Helmert\" AND all:EEG",
+      "filters": "max_results=15 (PREPRINT REPOSITORY)",
+      "total_hits": 0,
+      "retrieved": 0,
+      "access": "OPEN_API_NO_AUTH",
+      "status": "OK"
+    },
+    {
+      "query_id": "NA-SCOP",
+      "database": "Scopus",
+      "date": "2026-12-29",
+      "category": "access_restriction_disclosure",
+      "query": "N/A",
+      "filters": "N/A",
+      "total_hits": null,
+      "retrieved": 0,
+      "access": "RESTRICTED",
+      "status": "NOT ACCESSIBLE \u2014 NOT SEARCHED (requires paid Elsevier API key / institutional subscription)"
+    },
+    {
+      "query_id": "NA-WEB ",
+      "database": "Web of Science",
+      "date": "2026-12-29",
+      "category": "access_restriction_disclosure",
+      "query": "N/A",
+      "filters": "N/A",
+      "total_hits": null,
+      "retrieved": 0,
+      "access": "RESTRICTED",
+      "status": "NOT ACCESSIBLE \u2014 NOT SEARCHED (requires Clarivate institutional API key)"
+    },
+    {
+      "query_id": "NA-ACM ",
+      "database": "ACM Digital Library",
+      "date": "2026-12-29",
+      "category": "access_restriction_disclosure",
+      "query": "N/A",
+      "filters": "N/A",
+      "total_hits": null,
+      "retrieved": 0,
+      "access": "RESTRICTED",
+      "status": "NOT ACCESSIBLE \u2014 NOT SEARCHED (no unauthenticated bulk search API)"
+    },
+    {
+      "query_id": "NA-GOOG",
+      "database": "Google Scholar",
+      "date": "2026-12-29",
+      "category": "access_restriction_disclosure",
+      "query": "N/A",
+      "filters": "N/A",
+      "total_hits": null,
+      "retrieved": 0,
+      "access": "RESTRICTED",
+      "status": "NOT ACCESSIBLE \u2014 NOT SEARCHED (automated scraping restricted / anti-bot gated; no official API)"
+    },
+    {
+      "query_id": "NA-IEEE",
+      "database": "IEEE Xplore API",
+      "date": "2026-12-29",
+      "category": "access_restriction_disclosure",
+      "query": "N/A",
+      "filters": "N/A",
+      "total_hits": null,
+      "retrieved": 0,
+      "access": "RESTRICTED",
+      "status": "NOT ACCESSIBLE \u2014 NOT SEARCHED (requires IEEE API key; IEEE journal papers partially covered via Crossref/OpenAlex)"
+    }
+  ],
+  "snowballing_9_seeds": [
+    {
+      "seed_key": "T3_43",
+      "openalex_id": "W3110151578",
+      "status": "OK",
+      "backward_total_refs_in_seed": 87,
+      "backward_fetched": 25,
+      "forward_total_citing": 2747,
+      "forward_fetched": 20
+    },
+    {
+      "seed_key": "T3_40",
+      "openalex_id": "W4310612975",
+      "status": "OK",
+      "backward_total_refs_in_seed": 38,
+      "backward_fetched": 25,
+      "forward_total_citing": 43,
+      "forward_fetched": 20
+    },
+    {
+      "seed_key": "T3_31",
+      "openalex_id": "W4401322011",
+      "status": "OK",
+      "backward_total_refs_in_seed": 157,
+      "backward_fetched": 25,
+      "forward_total_citing": 55,
+      "forward_fetched": 20
+    },
+    {
+      "seed_key": "T3_06",
+      "openalex_id": "W7214752306",
+      "status": "OK",
+      "backward_total_refs_in_seed": 33,
+      "backward_fetched": 25,
+      "forward_total_citing": 2,
+      "forward_fetched": 2
+    },
+    {
+      "seed_key": "T3_13",
+      "openalex_id": "W7225320890",
+      "status": "OK",
+      "backward_total_refs_in_seed": 63,
+      "backward_fetched": 25,
+      "forward_total_citing": 0,
+      "forward_fetched": 0
+    },
+    {
+      "seed_key": "JNE_KUMAR2026",
+      "openalex_id": "W7225331718",
+      "status": "OK",
+      "backward_total_refs_in_seed": 29,
+      "backward_fetched": 25,
+      "forward_total_citing": 1,
+      "forward_fetched": 1
+    },
+    {
+      "seed_key": "JNE_NILSSON2026",
+      "openalex_id": "W7234272633",
+      "status": "OK",
+      "backward_total_refs_in_seed": 27,
+      "backward_fetched": 24,
+      "forward_total_citing": 0,
+      "forward_fetched": 0
+    },
+    {
+      "seed_key": "REF_BHATIA2019",
+      "openalex_id": "W2771202495",
+      "status": "OK",
+      "backward_total_refs_in_seed": 35,
+      "backward_fetched": 25,
+      "forward_total_citing": 580,
+      "forward_fetched": 20
+    },
+    {
+      "seed_key": "REF_BARBER2021",
+      "openalex_id": "W2943913950",
+      "status": "OK",
+      "backward_total_refs_in_seed": 31,
+      "backward_fetched": 25,
+      "forward_total_citing": 884,
+      "forward_fetched": 20
+    }
+  ],
+  "dedup_and_screening_summary": {
+    "total_raw_records": 634,
+    "duplicates_removed": 48,
+    "unique_records_screened": 586,
+    "already_in_v9_bib": 12,
+    "preprints_tagged": 60,
+    "peer_reviewed_or_other": 526,
+    "ai_screen_class_counts": {
+      "relevant": 44,
+      "uncertain": 215,
+      "irrelevant": 204,
+      "potentially_relevant": 123
+    },
+    "excluded_audit_sample_size": 20
+  },
+  "excluded_audit_sample_20": [
+    {
+      "title": "Conformal Language Modeling",
+      "year": 2024,
+      "doi": "10.48550/arxiv.2306.10193",
+      "venue": "International Conference on Learning Representations",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "Learn then test: Calibrating predictive algorithms to achieve risk control",
+      "year": 2025,
+      "doi": "10.1214/24-aoas1998",
+      "venue": "The Annals of Applied Statistics",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "Behavior needs neural variability",
+      "year": 2021,
+      "doi": "10.1016/j.neuron.2021.01.023",
+      "venue": "Neuron",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "Characterizing the dynamics of mental representations: the temporal generalization method",
+      "year": 2014,
+      "doi": "10.1016/j.tics.2014.01.002",
+      "venue": "Trends in Cognitive Sciences",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "Hamiltonian Lift of Bures--Wasserstein Covariance Dynamics with a Spectral Floor",
+      "year": 2026,
+      "doi": "",
+      "venue": "arXiv (PREPRINT)",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "PhysioBank, PhysioToolkit, and PhysioNet: Components of a New Research Resource for Complex Physiologic Signals",
+      "year": 2000,
+      "doi": "10.1161/01.cir.101.23.e215",
+      "venue": "Circulation",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "An associated bundle approach to the Bures--Wasserstein geometry of fixed rank covariance matrices",
+      "year": 2025,
+      "doi": "",
+      "venue": "arXiv (PREPRINT)",
+      "ai_screen_reason": "Off-domain topic (non-EEG / non-neurophysiology)"
+    },
+    {
+      "title": "On the n-Coupling Problem",
+      "year": 2002,
+      "doi": "10.1006/jmva.2001.2005",
+      "venue": "Journal of Multivariate Analysis",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "The Rotation of Eigenvectors by a Perturbation. III",
+      "year": 1970,
+      "doi": "10.1137/0707001",
+      "venue": "SIAM Journal on Numerical Analysis",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "Divergence unveils further distinct phenotypic traits of human brain connectomics fingerprint.",
+      "year": 2026,
+      "doi": "10.1016/j.isci.2025.114282",
+      "venue": "iScience",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "Scikit-learn: Machine Learning in Python",
+      "year": 2012,
+      "doi": "10.48550/arxiv.1201.0490",
+      "venue": "ORBi (University of Li\u00e8ge)",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "Multi-Source and Test-Time Domain Adaptation on Multivariate Signals using Spatio-Temporal Monge Alignment",
+      "year": 2024,
+      "doi": "10.48550/arxiv.2407.14303",
+      "venue": "arXiv",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "Entropic Optimal Transport between Unbalanced Gaussian Measures has a Closed Form",
+      "year": 2020,
+      "doi": "10.48550/arxiv.2006.02572",
+      "venue": "neural information processing systems",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "Computational Optimal Transport",
+      "year": 2018,
+      "doi": "10.48550/arxiv.1803.00567",
+      "venue": "arXiv",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "Manifold-valued image processing with SPD matrices",
+      "year": 2020,
+      "doi": "10.1016/b978-0-12-814725-2.00010-8",
+      "venue": "Riemannian Geometric Statistics in Medical Image Analysis",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "Barycenters in the Wasserstein Space",
+      "year": 2011,
+      "doi": "10.1137/100805741",
+      "venue": "SIAM Journal on Mathematical Analysis",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "Cortical Hierarchy Dynamically Organizes Large-Scale Neural Propagation",
+      "year": 2026,
+      "doi": "10.64898/2026.08.29.747943",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "Conformal Inference of Counterfactuals and Individual Treatment Effects",
+      "year": 2021,
+      "doi": "10.1111/rssb.12445",
+      "venue": "Journal of the Royal Statistical Society Series B (Statistical Methodology)",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "Motor Imagery Classification via Kernel-Based Domain Adaptation on an SPD Manifold.",
+      "year": 2022,
+      "doi": "10.3390/brainsci12050659",
+      "venue": "Brain sciences",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    },
+    {
+      "title": "Density operators as an arena for differential geometry",
+      "year": 1993,
+      "doi": "10.1016/0034-4877(93)90060-r",
+      "venue": "Reports on Mathematical Physics",
+      "ai_screen_reason": "Insufficient overlap with PD/EEG/geometry/spectral/conformal scope"
+    }
+  ]
+}
