@@ -1,0 +1,15 @@
+ID,Category,Source,Potential_Effect,Evidence,Mitigation,Residual_Uncertainty
+B01,Selection bias,Public OpenNeuro academic cohorts,Limited clinical spectrum,3 sites only,Zero-overlap 3-cohort design,Moderate
+B02,Sampling bias,Iowa PD-heavy (`100/149`); Tremor+ `n=6`,Prior shift & tiny subgroup power,Confirmed,Balanced NLL (`tau=0.50`) + unique-subject tests,High for Tremor+
+B03,Measurement bias,Incompatible online references (`Pz`/`CPz`/`A1-A2`),312/312 Tyler NaNs,Confirmed,Project-first `(C-1)` Helmert,Mitigated
+B04,Information bias,No harmonized UPDRS across Iowa/UNM/AHEPA,Cannot compare severity strata across sites,Metadata gap,MoCA stratification on Iowa only,Unresolved
+B05,Verification bias,Clinical diagnoses (no autopsy),Label noise ceiling,Secondary data,Noted in Limitations,Unresolved
+B06,Confounding,"Aging (`1/f`), cognition (MoCA), medication, tremor",Spurious PD slowing,Confirmed,"HC age residualization, ON/OFF ICC, Wiener tremor control",Residual cognitive/med effects
+B07,Label uncertainty,Tremor+ SNR threshold choice (`13.55` vs `9.92` dB),Changes borderline session count,Sensitivity checked,HC-calibrated `3x1.4826xMAD` reported + sensitivity,Mitigated
+B08,Dataset artefacts,Minimal cleaning vs Autoreject/ICLabel rank loss,Opposite cross-site effects,Confirmed across P1–P3,All 3 arms reported systematically,Controlled
+B09,Site/device effects,"61-ch vs 19-ch AHEPA, EO vs EC mismatch",EO->AHEPA EC OOD drops to `0.490`,Confirmed,EC-matched spectral OOD (`0.690–0.703`),Requires matched state
+B10,Demographic imbalance,Female rate 36–50%; PD vs HC sex skew,Sex coverage gap `7.5 pp` (2G),Confirmed,4G-Mondrian closes gap to `0.0–1.0 pp`,Mitigated
+B11,Data leakage,Window overlap & reference-channel leakage,Inflates accuracy,Zero overlap verified,Subject-disjoint CV + per-fold CV+,Mitigated
+B12,Estimation bias,Descriptive Friedman across correlated UNM arms,Non-independent blocks,Known,Explicitly labeled *descriptive* + arm-avg. check,Transparent
+B13,Selective reporting,"Hiding `AIRM >= BW`, `no-trans > damped`, `2/7/6`",Overstates novelty,"Disclosed in abstract, text, COUNTEREVIDENCE",Complete reporting,Mitigated
+B14,Shared dependencies,Iowa/UNM widely reused in PD EEG literature,Benchmark concentration,Noted in EVIDENCE_DEPENDENCY,Added AHEPA + reverse-direction ref,Moderate

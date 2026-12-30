@@ -1,0 +1,7 @@
+# STRUCTURED_ABSTRACT — Paper 3 (Section 35)
+
+Preserves the exact verified 4-part IOP *Journal of Neural Engineering* structured abstract in `paper3_spectrohelmert_jne_v11.tex`:
+- **Objective:** Incompatible references, tremor/slowing confounding, and absent open-set dementia checks break cross-site PD resting-EEG models.
+- **Approach:** `N=287` subjects (`312` recordings, zero overlap): Iowa train (`149`, `Pz`, EO), frozen UNM test (`50/75`, `CPz`, ON/OFF, 3-axis accel., EO/EC), AHEPA open-set (`88`, `A1-A2`, EC). Stream 1 `2–45 Hz` log-PSD + PARCOR; Stream 2 project-first Helmert + robust covariance + BW transport; equal-`z` fusion + true per-fold Mondrian CV+ + OOD + 200-surrogate tremor + 1-wk ICC + 4G sex-fairness + multi-Gaussian checks.
+- **Main results:** Swap error `<=8.92e-16` (`0/312` vs `312/312` NaNs, `1.3–4.5x` better unreg. `kappa` than CAR+drop-last); #1 rank `2.79` (`p=4.93e-24` descriptive, `74.5%` ext. BalAcc, EC-OFF `0.814`, `73.5%` matched affine); Helmert-AIRM arm-avg. top `2.00` (`0.842`); no-transport `0.768 > 0.762`; per-fold coverage `88–94%` (`0` empty, `2/7/6` vs `CC-Naive`); Wiener EO `12/12` non-neg (`p>=0.059`), Hjorth `n=6 p=0.076`; ICC raw `0.829–0.910`, centered `0.437–0.547`; 4G gap `0.0–1.0 pp`; AHEPA spectral OOD `0.690–0.703`.
+- **Significance:** Reference-invariant geometry, tremor controls, and reliability auditing establish concrete cross-site operating boundaries for PD resting EEG.

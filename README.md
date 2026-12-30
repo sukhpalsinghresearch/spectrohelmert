@@ -7,9 +7,9 @@
 **Reference-Invariant Biophysical Modeling, Raw-Waveform Tremor Partialization, and Conformal Auditing for Cross-Site Parkinson's Resting EEG**
 
 **Authors:**  
-- **Sukhpal Singh** — Department of Computer Science and Engineering, Thapar Institute of Engineering and Technology, Patiala, India ([ORCID: 0009-0005-5458-1300](https://orcid.org/0009-0005-5458-1300)) · `ssingh1_phd23@thapar.edu`  
+- **Sukhpal Singh**\* (Corresponding Author) — Department of Computer Science and Engineering, Thapar Institute of Engineering and Technology, Patiala, India ([ORCID: 0009-0005-5458-1300](https://orcid.org/0009-0005-5458-1300)) · `ssingh1_phd23@thapar.edu`  
 - **Husanbir Singh Pannu** — Department of Computer Science and Engineering, Thapar Institute of Engineering and Technology, Patiala, India ([ORCID: 0000-0002-8375-5235](https://orcid.org/0000-0002-8375-5235)) · `hspannu@thapar.edu`  
-- **Poonam Saini**\* (Corresponding Author) — Department of Computer Science and Engineering, Punjab Engineering College, Chandigarh, India ([ORCID: 0000-0002-5271-7025](https://orcid.org/0000-0002-5271-7025)) · `poonamsaini@pec.edu.in`
+- **Poonam Saini** — Department of Computer Science and Engineering, Punjab Engineering College, Chandigarh, India ([ORCID: 0000-0002-5271-7025](https://orcid.org/0000-0002-5271-7025)) · `poonamsaini@pec.edu.in`
 
 ---
 

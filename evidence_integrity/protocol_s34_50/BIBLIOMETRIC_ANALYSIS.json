@@ -1,0 +1,24 @@
+{
+  "source": "PAPER3_JNE_V10_CAMERA_READY/references.bib + OpenAlex API (2026-12-29)",
+  "total_refs": 53,
+  "internal_citation_edges": 139,
+  "year_distribution": {
+    "1975": 2,
+    "1987": 1,
+    "2004": 1,
+    "2005": 1,
+    "2008": 1,
+    "2016": 1,
+    "2017": 2,
+    "2018": 2,
+    "2019": 5,
+    "2020": 2,
+    "2021": 3,
+    "2022": 3,
+    "2023": 7,
+    "2024": 6,
+    "2025": 7,
+    "2026": 9
+  },
+  "guardrail": "Citation counts reflect historical influence, not correctness; sparse links reflect community boundaries (Zupic & Cater 2015, Section 48)."
+}

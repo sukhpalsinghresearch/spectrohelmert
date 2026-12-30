@@ -1,0 +1,4 @@
+# SCIENTIFIC_INTEGRATION_AND_NOVELTY_ANALYSIS — Paper 3 (Torraco 2005, Section 45)
+
+- **"Strip-the-Branding" Test:** Without the name `SpectroHelmert`, the paper establishes that *projecting zero-reference montages onto an orthonormal `(C-1)`-D Helmert subspace before robust scatter estimation eliminates rank-deficiency failures across incompatible online references (`Pz`/`CPz`/`A1-A2`), and pairing that invariant geometric stream with `2–45 Hz` aperiodic modeling, Wiener tremor partialization, matched calibration, and per-fold conformal auditing defines concrete cross-site operating boundaries for PD resting EEG.*
+- **Simpler-Alternative Audit:** `Helmert-AIRM` beats `Helmert-BW` on arm-averaged rank (`2.00`), and no-transport `Helmert-BW` beats damped transport (`0.768` vs `0.762`). The contribution is therefore honestly positioned as **methodological (pre-scatter Helmert invariance) + evaluative/integrative**, not universal superiority of BW transport.

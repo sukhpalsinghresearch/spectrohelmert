@@ -1,0 +1,54 @@
+BibKey,Year,Venue,Aperiodic/1f,Ref/Invariance,Riemannian/OT,Leakage/Repro,Tremor/Laplacian,Conformal/Calib,PD/Dementia EEG
+T3_01,2026,npj Parkinson's Disease,N,N,N,N,N,N,Y
+T3_04,2026,npj Parkinson's Disease,N,N,N,N,Y,N,Y
+T3_06,2026,Frontiers in Neuroinformatics,N,N,N,Y,N,N,Y
+T3_10,2026,Frontiers in Aging Neuroscience,N,N,N,N,N,N,Y
+T3_11,2026,Frontiers in Neurology,N,N,N,N,Y,N,Y
+T3_13,2026,Journal of Neural Engineering,N,N,N,Y,N,N,Y
+T3_14,2026,IEEE Transactions on Neural Systems ,Y,N,N,N,N,N,Y
+T3_17,2025,IEEE Transactions on Neural Systems ,N,N,N,N,N,N,N
+T3_19,2025,eBioMedicine,Y,N,N,N,N,N,Y
+T3_20,2025,Frontiers in Aging Neuroscience,Y,N,N,N,N,N,N
+T3_23,2025,Scientific Reports,N,N,N,N,N,N,Y
+T3_24,2025,Movement Disorders,N,N,N,N,Y,N,N
+T3_30,2024,npj Parkinson's Disease,N,N,N,N,N,N,Y
+T3_31,2024,eBioMedicine,N,N,N,N,N,N,N
+T3_34,2023,Data,N,N,N,Y,N,N,Y
+T3_37,2022,Neuroinformatics,Y,N,N,N,N,N,N
+T3_40,2022,Frontiers in Human Neuroscience,N,N,Y,N,N,N,N
+T3_41,2022,Frontiers in Aging Neuroscience,N,N,N,N,N,N,Y
+T3_43,2020,Nature Neuroscience,Y,N,N,N,N,N,N
+T3_44,2020,NeuroImage,N,N,N,N,N,N,N
+REF_NOLTE2004,2004,Clinical Neurophysiology,N,N,N,N,Y,N,N
+REF_NOLTE2008,2008,Physical Review Letters,N,N,N,N,N,N,N
+REF_BHATIA2019,2019,Expositiones Mathematicae,N,N,Y,N,N,N,N
+REF_BARBER2021,2021,The Annals of Statistics,N,N,N,N,N,N,N
+REF_LAWHERN2018,2018,Journal of Neural Engineering,N,N,N,N,N,N,N
+REF_SCHIRRMEISTER2017,2017,Human Brain Mapping,N,N,N,N,N,N,N
+REF_JAS2017,2017,NeuroImage,N,N,N,Y,N,N,N
+REF_ICLABEL2019,2019,NeuroImage,N,N,N,N,N,N,N
+REF_COLLINS2024,2024,BMJ,N,N,N,Y,N,N,N
+REF_KOONLI2016,2016,Journal of Chiropractic Medicine,N,N,N,Y,N,N,N
+REF_TYLER1987,1987,The Annals of Statistics,N,N,N,N,N,N,N
+REF_CHAIBUBNETO2019,2019,npj Digital Medicine,N,N,N,Y,N,N,N
+REF_CHAIBUBNETO2019KDD,2019,Proceedings of the 25th ACM SIGKDD I,N,N,N,N,N,N,N
+REF_MANE2021,2021,,N,N,N,N,N,N,N
+REF_BURG1975,1975,,Y,N,N,N,N,N,N
+REF_ANJUM2023DS,2023,,N,N,N,N,N,N,N
+REF_CAVANAGH2021,2021,,N,N,N,N,N,N,Y
+REF_AHEPA2023DS,2024,,N,N,N,Y,N,N,Y
+JNE_KUMAR2026,2026,Journal of Neural Engineering,N,N,N,Y,N,Y,N
+JNE_NILSSON2026,2026,Journal of Neural Engineering,N,N,Y,N,N,N,N
+JNE_DENOYER2025,2025,Journal of Neural Engineering,N,N,N,N,N,N,Y
+JNE_BAKAS2025,2025,Journal of Neural Engineering,N,N,N,N,N,N,N
+JNE_KREMER2024,2024,Journal of Neural Engineering,N,N,Y,N,N,N,N
+JNE_KE2023,2023,Journal of Neural Engineering,Y,N,N,N,N,N,N
+JNE_AVERNA2023,2023,Journal of Neural Engineering,Y,N,N,N,N,N,Y
+JNE_SIBILANO2023,2023,Journal of Neural Engineering,N,N,N,Y,N,N,N
+REF_HJORTH1975,1975,Electroencephalography and Clinical ,N,N,N,N,N,N,N
+REF_VOVK2005,2005,Springer,N,N,N,N,N,N,N
+REF_RODRIGUES2019,2019,IEEE Transactions on Biomedical Engi,N,N,Y,N,N,N,N
+REF_ZANINI2018,2018,IEEE Transactions on Biomedical Engi,N,N,Y,N,N,N,N
+REF_BROOKSHIRE2024,2024,Frontiers in Neuroscience,N,N,N,Y,N,N,N
+REF_BARBER2023,2023,The Annals of Statistics,N,N,N,N,N,Y,N
+REF_IMU2023,2023,Informatics in Medicine Unlocked,N,N,N,N,N,N,Y
